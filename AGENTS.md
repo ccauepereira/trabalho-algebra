@@ -38,19 +38,25 @@ Todas as implementações, testes e notebooks devem respeitar estritamente este 
      $$w_i = \mathrm{IDF}(t_i) = 1 + \ln\left(\frac{n + 1}{\mathrm{df}_i + 1}\right) \ge 1.$$
    - Transformação linear diagonal (com $D_{\mathrm{IDF}} = \operatorname{diag}(w_1, \ldots, w_m)$ fixada pela coleção): $B = D_{\mathrm{IDF}} A$ e $q_{\mathrm{TF-IDF}} = D_{\mathrm{IDF}} q$, implementada via *broadcasting* (`w[:, None] * A`) sem materializar $D_{\mathrm{IDF}} \in \mathbb{R}^{m \times m}$.
    - Os pesos IDF são calculados **exclusivamente** a partir da coleção $A$; nunca recalcular IDF incluindo a consulta $q$ nem expandir o vocabulário em tempo de busca.
-5. **Distinção explícita entre definição matemática e convenção computacional**:
+   - `ranking_tfidf` exige consulta baseada em frequências não negativas ($q \in \mathbb{R}_{\ge 0}^m$), enquanto `ponderar_consulta` permanece aceitando vetores reais genéricos em $\mathbb{R}^m$ por representar a transformação linear $x \mapsto D_{\mathrm{IDF}} x$.
+5. **Matrizes de Gram e similaridade entre documentos (contrato fixado na P4)**:
+   - Matriz de Gram dos documentos: $G = A^T A \in \mathbb{R}^{n \times n}$ ($G_{ij} = d_i^T d_j$), explicitamente diferenciada da matriz de Gram de características/termos $A A^T \in \mathbb{R}^{m \times m}$.
+   - Matriz de similaridade do cosseno: $C = \hat{A}^T \hat{A}$, construída reutilizando `normalizar_colunas(A)` **sem clipping arbitrário** para preservar as propriedades algébricas de matriz de Gram (simetria e semidefinição positiva); colunas nulas produzem linha, coluna e diagonal iguais a `0.0`.
+   - Sob ponderação TF-IDF ($B = D A$), vale $G_B = B^T B = A^T D^2 A$.
+   - Na recuperação de itens relacionados (`documentos_semelhantes`), o próprio item consultado (`indice`) é sempre excluído dos resultados.
+6. **Distinção explícita entre definição matemática e convenção computacional**:
    - Toda vez que o código adotar uma convenção que não seja uma identidade matemática universal, ela deve ser explicitamente documentada como **convenção computacional**.
    - **Entradas finitas**: todas as funções numéricas rejeitam `NaN` e `±Inf` com `ValueError`.
    - **Vetores nulos no cosseno**: matematicamente a razão $0/0$ e o ângulo são indefinidos; computacionalmente, `cosseno` e `escores_cosseno` retornam `0.0` quando alguma norma é nula.
    - **Normalização de colunas (`normalizar_colunas`)**: colunas nulas ($\|m_j\|_2 = 0$) são preservadas como colunas nulas por convenção computacional explícita.
    - **Coleção sem documentos ($n = 0$) no IDF**: $\mathrm{df}_i = 0$ e a fórmula suavizada produz $w_i = 1.0$.
-   - **Estabilidade numérica do cosseno**: aplica-se recorte (`np.clip`) em $[-1.0, 1.0]$ para neutralizar desvios de arredondamento IEEE 754 (ex.: `1.0000000000000002`).
+   - **Estabilidade numérica do cosseno**: aplica-se recorte (`np.clip`) em $[-1.0, 1.0]$ em `cosseno` e `escores_cosseno` para neutralizar desvios de arredondamento IEEE 754 (ex.: `1.0000000000000002`), mas **não** em `matriz_similaridade_cosseno` ($C = \hat{A}^T \hat{A}$).
    - **Tokenização**: normalização Unicode NFC, `casefold()`, recomposição NFC e extração de sequências alfanuméricas Unicode (`[^\W_]+`), separando pontuação, hífens e sublinhados.
    - **Ordem do vocabulário**: ordem lexicográfica Unicode (`sorted`), não ordenação colacional linguística.
    - **Ranking lexical**: retorna até $k$ pares `(índice, escore)` com `escore > 0.0`; empates exatos preservam a ordem original dos documentos (`kind="stable"`); consultas sem termos no vocabulário produzem vetor nulo e lista vazia `[]`.
-6. **Convenções reservadas para fases futuras (não implementar antes da fase autorizada)**:
-   - Matriz de Gram: $G = A^T A$ (para colunas unitárias via `normalizar_colunas`, $G_{ij}$ corresponde aos cossenos de pares não nulos).
-   - SVD: $A = U \Sigma V^T$; em LSI, usar a mesma projeção $U_k^T q$ e $U_k^T A$.
+7. **Convenções reservadas para fases futuras (não implementar antes da fase autorizada)**:
+   - Decomposição espectral (P5): $G = Q \Lambda Q^T$.
+   - SVD (P6): $A = U \Sigma V^T$; em LSI, usar a mesma projeção $U_k^T q$ e $U_k^T A$.
    - Embeddings neurais devem ser claramente diferenciados de LSI.
    - RAG deve separar explicitamente recuperação, montagem de contexto e geração.
 

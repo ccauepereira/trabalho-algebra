@@ -15,8 +15,8 @@ Projeto acadêmico da disciplina de Álgebra Linear do IFCE: **Recuperação da 
 | **P0** | Auditoria da base matemática e computacional | Contrato matemático, convenções e validação da base inicial | Todos | Aprovada (ressalvas fechadas na P3) |
 | **P1** | Representação vetorial e matriz termo-documento | Vetores em $\mathbb{R}^m$, coordenadas, matrizes $A \in \mathbb{R}^{m \times n}$ | 5–6 | Consolidada |
 | **P2** | Produto escalar, norma, cosseno e ranking lexical | Produto interno, norma euclidiana, ângulo, ortogonalidade, $A^T q$ | 7–8, 10 | Consolidada |
-| **P3** | Ponderação TF-IDF e transformações lineares diagonais | Transformação linear $T(x)=D_{\mathrm{IDF}}x$, núcleo, imagem, posto, inversa, normalização de colunas | 9–10 | Concluída (em auditoria) |
-| **P4** | Matriz de Gram e similaridade documento-documento | Produto matricial $G = A^T A$, simetria, semidefinição positiva | 12 | Pendente |
+| **P3** | Ponderação TF-IDF e transformações lineares diagonais | Transformação linear $T(x)=D_{\mathrm{IDF}}x$, núcleo, imagem, posto, inversa, normalização de colunas | 9–10 | Aprovada (ressalva fechada na P4) |
+| **P4** | Matriz de Gram e similaridade documento-documento | Produto matricial $G = A^T A$, simetria, semidefinição positiva, núcleo, posto, $C = \hat{A}^T\hat{A}$ e aplicações | 12 | Concluída (em auditoria) |
 | **P5** | Autovalores, autovetores e diagonalização | Decomposição espectral de matrizes simétricas ($G = Q \Lambda Q^T$) | 12–13 | Pendente |
 | **P6** | SVD, aproximação de posto reduzido e LSI | $A = U \Sigma V^T$, projeções ortogonais ($U_k^T q$, $U_k^T A$), posto $k$ | 14–15 | Pendente |
 | **P7** | Embeddings neurais e busca semântica | Espaços vetoriais densos, geometria de similaridade, comparação com LSI | 16 | Pendente |

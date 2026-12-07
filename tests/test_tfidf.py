@@ -114,6 +114,17 @@ class TestTfIdf(unittest.TestCase):
         with self.assertRaises(ValueError):
             ranking_tfidf(A_neg, [1.0, 0.0])
 
+        # ranking_tfidf rejeita consultas com frequências negativas,
+        # enquanto ponderar_consulta continua aceitando vetores reais genéricos em R^m
+        q_neg = np.array([0.0, -1.0, 0.0, 1.0, 0.0])
+        with self.assertRaises(ValueError):
+            ranking_tfidf(self.A, q_neg)
+        with self.assertRaises(ValueError):
+            ranking_tfidf(self.A, q_neg, pesos=self.pesos)
+        np.testing.assert_allclose(
+            ponderar_consulta(q_neg, self.pesos), self.pesos * q_neg, rtol=1e-12, atol=1e-12
+        )
+
         for invalido in [np.nan, np.inf, -np.inf]:
             A_inv = np.array([[invalido, 1.0], [0.0, 1.0]])
             with self.assertRaises(ValueError):

@@ -59,7 +59,10 @@ def ponderar_matriz(A: ArrayLike, pesos: ArrayLike) -> np.ndarray:
 
 
 def ponderar_consulta(q: ArrayLike, pesos: ArrayLike) -> np.ndarray:
-    """Aplica q_TF-IDF = D_IDF q usando os pesos IDF fixados da coleção."""
+    """Aplica a transformação linear genérica T(q) = D_IDF q em R^m.
+
+    Aceita vetores reais finitos genéricos (inclusive com coordenadas negativas).
+    """
     q_arr = np.asarray(q, dtype=float)
     if q_arr.ndim != 1:
         raise ValueError("O vetor de consulta q deve ser unidimensional.")
@@ -97,11 +100,18 @@ def ranking_tfidf(
 ) -> list[tuple[int, float]]:
     """Ranqueia documentos por cosseno após ponderação TF-IDF.
 
+    Requer consulta baseada em frequências não negativas (q >= 0) e matriz A >= 0.
     Quando `pesos` não é fornecido, os pesos IDF são calculados exclusivamente
     a partir da coleção A (nunca incluindo a consulta q).
     """
     A_arr = _validar_matriz_frequencias(A)
+    q_arr = np.asarray(q, dtype=float)
+    if q_arr.ndim != 1:
+        raise ValueError("O vetor de consulta q deve ser unidimensional.")
+    _garantir_finito(q_arr, "q")
+    if np.any(q_arr < 0.0):
+        raise ValueError("O vetor de consulta q não pode conter frequências negativas.")
     pesos_arr = pesos_idf(A_arr) if pesos is None else _validar_pesos_positivos(pesos)
     B = ponderar_matriz(A_arr, pesos_arr)
-    q_ponderado = ponderar_consulta(q, pesos_arr)
+    q_ponderado = ponderar_consulta(q_arr, pesos_arr)
     return ranking_lexical(B, q_ponderado, k=k)
