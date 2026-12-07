@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" xml:lang="pt-BR">
+<rect x="0" y="0" width="1280" height="720" fill="#F7F5EE"/>
+<line x1="48" y1="48" x2="48" y2="672" stroke="#032D4E" stroke-width="1" opacity=".28"/>
+<text x="30" y="64" font-family="Calibri" font-size="15" fill="#032D4E" transform="rotate(-90 30 64)">IFCE  ·  ÁLGEBRA LINEAR</text>
+<text x="74" y="62" font-family="Calibri" font-size="16px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="1px">14   /   SVD</text>
+<text x="74" y="112" font-family="Cambria" font-size="42px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">SVD separa orientação, escala e coordenadas</text>
+<text x="74" y="145" font-family="Calibri" font-size="19px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">A fotografia e a visualização matricial abaixo vêm da P6; valores de posto e erro são os resultados ali calculados.</text>
+<line x1="74" y1="166" x2="1206" y2="166" stroke="#032D4E" stroke-width="1" opacity=".28"/>
+<text x="1206" y="690" font-family="Calibri" font-size="15px" font-weight="normal" fill="#032D4E" text-anchor="end" letter-spacing="0px">14  ·  IFCE</text>
+<g id="svd-full" data-pptx-replace-with="formula" data-pptx-x="80" data-pptx-y="186" data-pptx-width="525" data-pptx-height="74" data-pptx-bounds="80 186 525 74"><metadata type="application/json"><![CDATA[{"latex": "A_{m\\times n}=U_{m\\times m}\\Sigma_{m\\times n}V^T_{n\\times n}", "display": "block", "font_size": 26, "color": "#032D4E", "align": "left"}]]></metadata><text x="80" y="237.06" text-anchor="start" font-family="Cambria Math" font-size="26px" fill="#032D4E">A = UΣVᵀ  (SVD completa)</text></g>
+<text x="80" y="276" font-family="Cambria Math" font-size="19px" font-weight="bold" fill="#17232D" text-anchor="start" letter-spacing="0px">U ∈ ℝᵐˣᵐ  ·  Σ ∈ ℝᵐˣⁿ  ·  V ∈ ℝⁿˣⁿ</text>
+<text x="80" y="304" font-family="Calibri" font-size="17px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">U e V são ortogonais; Σ é diagonal retangular.</text>
+<image x="80" y="320" width="530" height="240" href="../images/p6-svd.png" preserveAspectRatio="xMidYMid meet"/>
+<text x="80" y="580" font-family="Calibri" font-size="16px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">Matrizes efetivamente geradas na P6 (decomposição econômica).</text>
+<g id="svd-rank-k" data-pptx-replace-with="formula" data-pptx-x="650" data-pptx-y="187" data-pptx-width="540" data-pptx-height="74" data-pptx-bounds="650 187 540 74"><metadata type="application/json"><![CDATA[{"latex": "A_k=U_k\\Sigma_kV_k^T", "display": "block", "font_size": 30, "color": "#032D4E", "align": "left"}]]></metadata><text x="650" y="238.06" text-anchor="start" font-family="Cambria Math" font-size="30px" fill="#032D4E">Aₖ = UₖΣₖVₖᵀ</text></g>
+<text x="650" y="276" font-family="Calibri" font-size="20px" font-weight="bold" fill="#17232D" text-anchor="start" letter-spacing="0px">reter k direções singulares → aproximação de posto k</text>
+<image x="650" y="302" width="545" height="220" href="../images/p6-photo.png" preserveAspectRatio="xMidYMid meet"/>
+<text x="650" y="545" font-family="Calibri" font-size="16px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">Fotografia real CC0; posto reduzido na P6.</text>
+<text x="650" y="585" font-family="Cambria Math" font-size="21px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">LSI projeta documentos e consulta: UₖᵀA  e  Uₖᵀq</text>
+<text x="650" y="617" font-family="Calibri" font-size="16px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">A P6 mostra economia de representação; não é garantia de melhor ranking universal.</text>
+</svg>

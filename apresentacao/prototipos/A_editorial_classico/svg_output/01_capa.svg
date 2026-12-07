@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" xml:lang="pt-BR">
+<rect width="1280" height="720" fill="#F7F5EE"/>
+<line x1="700" y1="0" x2="700" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="760" y1="0" x2="760" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="820" y1="0" x2="820" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="880" y1="0" x2="880" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="940" y1="0" x2="940" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="1000" y1="0" x2="1000" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="1060" y1="0" x2="1060" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="1120" y1="0" x2="1120" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="1180" y1="0" x2="1180" y2="720" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="0" x2="1280" y2="0" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="60" x2="1280" y2="60" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="120" x2="1280" y2="120" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="180" x2="1280" y2="180" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="240" x2="1280" y2="240" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="300" x2="1280" y2="300" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="360" x2="1280" y2="360" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="420" x2="1280" y2="420" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="480" x2="1280" y2="480" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="540" x2="1280" y2="540" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="600" x2="1280" y2="600" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="660" x2="1280" y2="660" stroke="#032D4E" stroke-width="1"/>
+<line x1="680" y1="720" x2="1280" y2="720" stroke="#032D4E" stroke-width="1"/>
+<path d="M760 460 L930 290 L1100 460 Z" fill="none" stroke="#032D4E" stroke-width="3"/>
+<path d="M820 450 A150 150 0 0 1 1060 335" fill="none" stroke="#F8E008" stroke-width="13"/>
+<text x="82" y="92" font-family="Calibri" font-size="17px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="1.5px">INSTITUTO FEDERAL DO CEARÁ  ·  CIÊNCIA DA COMPUTAÇÃO</text>
+<text x="82" y="235" font-family="Cambria" font-size="62px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">Recuperação da</text>
+<text x="82" y="310" font-family="Cambria" font-size="70px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">Informação</text>
+<rect x="82" y="340" width="218" height="12" rx="0" fill="#F8E008" stroke="none" stroke-width="1" opacity="1"/>
+<text x="82" y="395" font-family="Calibri" font-size="26px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">da Álgebra Linear à Inteligência Artificial Generativa</text>
+<text x="82" y="530" font-family="Calibri" font-size="19px" font-weight="normal" fill="#032D4E" text-anchor="start" letter-spacing="0px">Álgebra Linear  ·  Bacharelado em Ciência da Computação</text>
+<text x="82" y="573" font-family="Calibri" font-size="18px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">Pedro Victor Holanda Cajazeiras  ·  Iudison Marllow Lourenço Rodrigues</text>
+<text x="82" y="650" font-family="Calibri" font-size="14px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="1px">IFCE  /  20 MIN  /  PORTUGUÊS</text>
+</svg>

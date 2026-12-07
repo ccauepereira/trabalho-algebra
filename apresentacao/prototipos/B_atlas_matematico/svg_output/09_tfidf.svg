@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" xml:lang="pt-BR">
+<rect x="0" y="0" width="1280" height="720" fill="#032D4E"/>
+<path d="M0 655 H1280" stroke="#F8E008" stroke-width="2" opacity=".72"/>
+<circle cx="1218" cy="56" r="7" fill="#F8E008"/>
+<text x="74" y="62" font-family="Calibri" font-size="16px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="1px">09   /   TF–IDF</text>
+<text x="74" y="112" font-family="Calibri" font-size="42px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">TF–IDF reescala coordenadas; o ranking muda</text>
+<text x="74" y="145" font-family="Calibri" font-size="19px" font-weight="normal" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">Experimento didático da P3 (4 documentos, consulta fixa). D₂ ultrapassa D₁ após ponderação por IDF.</text>
+<line x1="74" y1="166" x2="1206" y2="166" stroke="#FFFFFF" stroke-width="1" opacity=".28"/>
+<text x="1206" y="690" font-family="Calibri" font-size="15px" font-weight="normal" fill="#FFFFFF" text-anchor="end" letter-spacing="0px">09  ·  IFCE</text>
+<defs><marker id="arrowhead" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#032D4E"/></marker></defs>
+<text x="80" y="205" font-family="Calibri" font-size="15px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="1px">COORDENADAS</text>
+<text x="80" y="248" font-family="Cambria Math" font-size="40px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">A</text>
+<defs><marker id="arrow_f8e008" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#F8E008"/></marker></defs>
+<path d="M145 235 L270 235" fill="none" stroke="#F8E008" stroke-width="5" marker-end="url(#arrow_f8e008)"/>
+<text x="292" y="248" font-family="Cambria Math" font-size="40px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">D</text>
+<defs><marker id="arrow_ffffff" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#FFFFFF"/></marker></defs>
+<path d="M355 235 L480 235" fill="none" stroke="#FFFFFF" stroke-width="4" marker-end="url(#arrow_ffffff)"/>
+<text x="502" y="248" font-family="Cambria Math" font-size="35px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">B = DA</text>
+<g id="tfidf-idf" data-pptx-replace-with="formula" data-pptx-x="80" data-pptx-y="278" data-pptx-width="510" data-pptx-height="72" data-pptx-bounds="80 278 510 72"><metadata type="application/json"><![CDATA[{"latex": "w_i=1+\\ln\\left(\\frac{n+1}{df_i+1}\\right)", "display": "block", "font_size": 26, "color": "#FFFFFF", "align": "left"}]]></metadata><text x="80" y="327.68" text-anchor="start" font-family="Cambria Math" font-size="26px" fill="#FFFFFF">wᵢ = 1 + ln((n+1)/(dfᵢ+1))</text></g>
+<g id="tfidf-diagonal" data-pptx-replace-with="formula" data-pptx-x="80" data-pptx-y="350" data-pptx-width="510" data-pptx-height="72" data-pptx-bounds="80 350 510 72"><metadata type="application/json"><![CDATA[{"latex": "D=\\operatorname{diag}(w_1,\\ldots,w_m)", "display": "block", "font_size": 27, "color": "#FFFFFF", "align": "left"}]]></metadata><text x="80" y="399.68" text-anchor="start" font-family="Cambria Math" font-size="27px" fill="#FFFFFF">D = diag(w₁, …, wₘ)</text></g>
+<g id="tfidf-matrix" data-pptx-replace-with="formula" data-pptx-x="80" data-pptx-y="422" data-pptx-width="510" data-pptx-height="68" data-pptx-bounds="80 422 510 68"><metadata type="application/json"><![CDATA[{"latex": "B=DA", "display": "block", "font_size": 30, "color": "#FFFFFF", "align": "left"}]]></metadata><text x="80" y="468.92" text-anchor="start" font-family="Cambria Math" font-size="30px" fill="#FFFFFF">B = DA</text></g>
+<g id="tfidf-query" data-pptx-replace-with="formula" data-pptx-x="80" data-pptx-y="487" data-pptx-width="510" data-pptx-height="68" data-pptx-bounds="80 487 510 68"><metadata type="application/json"><![CDATA[{"latex": "T(q)=Dq", "display": "block", "font_size": 30, "color": "#FFFFFF", "align": "left"}]]></metadata><text x="80" y="533.92" text-anchor="start" font-family="Cambria Math" font-size="30px" fill="#FFFFFF">T(q) = Dq</text></g>
+<text x="80" y="584" font-family="Calibri" font-size="18px" font-weight="normal" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">wᵢ ≥ 1: D é invertível; reponderar termos muda ângulos.</text>
+<image x="630" y="190" width="555" height="263" href="../images/p3-ranking.png" preserveAspectRatio="xMidYMid meet"/>
+<text x="630" y="480" font-family="Calibri" font-size="16px" font-weight="bold" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">P3 · ranking por cosseno</text>
+<text x="630" y="523" font-family="Calibri" font-size="16px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">Documento</text>
+<text x="846" y="523" font-family="Calibri" font-size="16px" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">BoW</text>
+<text x="970" y="523" font-family="Calibri" font-size="16px" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">TF–IDF</text>
+<text x="1120" y="523" font-family="Calibri" font-size="16px" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">Posição</text>
+<line x1="630" y1="533" x2="1180" y2="533" stroke="#FFFFFF" stroke-width="1"/>
+<text x="630" y="565" font-family="Calibri" font-size="18px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">D₁</text>
+<text x="846" y="565" font-family="Calibri" font-size="18px" font-weight="normal" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">0,7071</text>
+<text x="970" y="565" font-family="Calibri" font-size="18px" font-weight="normal" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">0,5380</text>
+<text x="1120" y="565" font-family="Calibri" font-size="17px" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">1º  →  2º</text>
+<line x1="630" y1="576" x2="1180" y2="576" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="630" y="610" font-family="Calibri" font-size="18px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">D₂</text>
+<text x="846" y="610" font-family="Calibri" font-size="18px" font-weight="normal" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">0,5000</text>
+<text x="970" y="610" font-family="Calibri" font-size="18px" font-weight="normal" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">0,5960</text>
+<text x="1120" y="610" font-family="Calibri" font-size="17px" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="0px">2º  →  1º</text>
+<text x="80" y="644" font-family="Calibri" font-size="16px" font-weight="bold" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">didático · não é benchmark</text>
+</svg>

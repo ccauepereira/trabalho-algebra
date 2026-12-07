@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" xml:lang="pt-BR">
+<rect width="1280" height="720" fill="#F0F2F1"/>
+<rect x="68" y="72" width="6" height="570" rx="0" fill="#F8E008" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="100" font-family="Calibri" font-size="17px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="1.4px">IFCE     ·     BACHARELADO EM CIÊNCIA DA COMPUTAÇÃO</text>
+<text x="100" y="232" font-family="Cambria" font-size="61px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">Recuperação da</text>
+<text x="100" y="306" font-family="Cambria" font-size="72px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">Informação</text>
+<text x="100" y="367" font-family="Calibri" font-size="26px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">da Álgebra Linear à Inteligência Artificial Generativa</text>
+<line x1="100" y1="407" x2="720" y2="407" stroke="#032D4E" stroke-width="2"/>
+<text x="100" y="475" font-family="Calibri" font-size="16px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="1.2px">ÁLGEBRA LINEAR</text>
+<text x="100" y="517" font-family="Calibri" font-size="21px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">Pedro Victor Holanda Cajazeiras</text>
+<text x="100" y="553" font-family="Calibri" font-size="21px" font-weight="normal" fill="#17232D" text-anchor="start" letter-spacing="0px">Iudison Marllow Lourenço Rodrigues</text>
+<text x="100" y="625" font-family="Calibri" font-size="16px" font-weight="normal" fill="#66727B" text-anchor="start" letter-spacing="0px">20 minutos     /     português brasileiro</text>
+<defs><marker id="arrowhead" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#032D4E"/></marker></defs>
+<line x1="810" y1="120" x2="1190" y2="120" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="180" x2="1190" y2="180" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="240" x2="1190" y2="240" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="300" x2="1190" y2="300" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="360" x2="1190" y2="360" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="420" x2="1190" y2="420" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="480" x2="1190" y2="480" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="540" x2="1190" y2="540" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="600" x2="1190" y2="600" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="120" x2="810" y2="610" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="870" y1="120" x2="870" y2="610" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="930" y1="120" x2="930" y2="610" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="990" y1="120" x2="990" y2="610" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="1050" y1="120" x2="1050" y2="610" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="1110" y1="120" x2="1110" y2="610" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="1170" y1="120" x2="1170" y2="610" stroke="#B6C3C8" stroke-width="1"/>
+<line x1="810" y1="430" x2="1190" y2="430" stroke="#032D4E" stroke-width="2"/>
+<line x1="980" y1="610" x2="980" y2="120" stroke="#032D4E" stroke-width="2"/>
+<defs><marker id="arrow_f8e008" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#F8E008"/></marker></defs>
+<path d="M980 430 L1140 260" fill="none" stroke="#F8E008" stroke-width="7" marker-end="url(#arrow_f8e008)"/>
+<defs><marker id="arrow_032d4e" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#032D4E"/></marker></defs>
+<path d="M980 430 L1085 490" fill="none" stroke="#032D4E" stroke-width="4" marker-end="url(#arrow_032d4e)"/>
+<path d="M980 360 A70 70 0 0 1 1032 382" fill="none" stroke="#F8E008" stroke-width="5"/>
+<text x="1070" y="248" font-family="Cambria Math" font-size="26px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">q</text>
+<text x="1098" y="515" font-family="Cambria Math" font-size="24px" font-weight="bold" fill="#032D4E" text-anchor="start" letter-spacing="0px">d</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" xml:lang="pt-BR">
+<rect x="0" y="0" width="1280" height="720" fill="#032D4E"/>
+<path d="M0 655 H1280" stroke="#F8E008" stroke-width="2" opacity=".72"/>
+<circle cx="1218" cy="56" r="7" fill="#F8E008"/>
+<text x="74" y="62" font-family="Calibri" font-size="16px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="1px">08   /   COSSENO</text>
+<text x="74" y="112" font-family="Calibri" font-size="42px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">A direção mede semelhança; a norma remove escala</text>
+<text x="74" y="145" font-family="Calibri" font-size="19px" font-weight="normal" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">Exemplo em ℝ³ com vetores de frequência não negativos; à direita, uma busca visual real refina a imagem por texto.</text>
+<line x1="74" y1="166" x2="1206" y2="166" stroke="#FFFFFF" stroke-width="1" opacity=".28"/>
+<text x="1206" y="690" font-family="Calibri" font-size="15px" font-weight="normal" fill="#FFFFFF" text-anchor="end" letter-spacing="0px">08  ·  IFCE</text>
+<line x1="100" y1="580" x2="565" y2="580" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="170" y1="610" x2="170" y2="218" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="270" y1="575" x2="270" y2="585" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="370" y1="575" x2="370" y2="585" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="470" y1="575" x2="470" y2="585" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="570" y1="575" x2="570" y2="585" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="165" y1="480" x2="175" y2="480" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="165" y1="380" x2="175" y2="380" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="165" y1="280" x2="175" y2="280" stroke="#FFFFFF" stroke-width="1"/>
+<defs><marker id="arrow_f8e008" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#F8E008"/></marker></defs>
+<path d="M170 580 L370 280" fill="none" stroke="#F8E008" stroke-width="6" marker-end="url(#arrow_f8e008)"/>
+<defs><marker id="arrow_ffffff" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#FFFFFF"/></marker></defs>
+<path d="M170 580 L270 480" fill="none" stroke="#FFFFFF" stroke-width="4" marker-end="url(#arrow_ffffff)"/>
+<path d="M216 534 A65 65 0 0 0 206 526" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="375" y="265" font-family="Cambria Math" font-size="24px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">d₁</text>
+<text x="280" y="475" font-family="Cambria Math" font-size="24px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">q</text>
+<text x="223" y="523" font-family="Cambria Math" font-size="22px" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">θ</text>
+<text x="105" y="615" font-family="Calibri" font-size="15px" font-weight="normal" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">projeção no plano x₁–x₃</text>
+<g id="cosine-definition" data-pptx-replace-with="formula" data-pptx-x="660" data-pptx-y="190" data-pptx-width="530" data-pptx-height="90" data-pptx-bounds="660 190 530 90"><metadata type="application/json"><![CDATA[{"latex": "\\operatorname{sim}(u,v)=\\frac{u^Tv}{\\|u\\|_2\\|v\\|_2}", "display": "block", "font_size": 29, "color": "#FFFFFF", "align": "left"}]]></metadata><text x="660" y="252.1" text-anchor="start" font-family="Cambria Math" font-size="29px" fill="#FFFFFF">sim(u,v) = uᵀv / (‖u‖₂‖v‖₂)</text></g>
+<text x="660" y="313" font-family="Cambria Math" font-size="24px" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">q = (1, 0, 1)ᵀ     d₁ = (2, 0, 3)ᵀ</text>
+<text x="660" y="350" font-family="Cambria Math" font-size="22px" font-weight="normal" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">qᵀd₁ = 1·2 + 0·0 + 1·3 = 5</text>
+<text x="660" y="390" font-family="Calibri" font-size="23px" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">‖q‖₂ = √2     ‖d₁‖₂ = √13</text>
+<text x="660" y="445" font-family="Calibri" font-size="26px" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">sim(q,d₁) = 5/√26 ≈ 0,9806</text>
+<text x="660" y="490" font-family="Cambria Math" font-size="20px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">0° → 1     ·     90° → 0     ·     180° → −1</text>
+<text x="660" y="519" font-family="Calibri" font-size="16px" font-weight="normal" fill="#EAF0F3" text-anchor="start" letter-spacing="0px">180° pertence ao espaço genérico; frequências lexicais vivem no ortante não negativo.</text>
+<image x="660" y="540" width="445" height="95" href="../images/google-lens-multisearch.webp" preserveAspectRatio="xMidYMid meet"/>
+<text x="1118" y="585" font-family="Calibri" font-size="15px" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">foto + “verde” →</text>
+<text x="1118" y="606" font-family="Calibri" font-size="15px" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0px">resultados visuais</text>
+</svg>

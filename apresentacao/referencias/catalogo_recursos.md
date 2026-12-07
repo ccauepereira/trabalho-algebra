@@ -1,0 +1,27 @@
+# Catálogo de imagens, fontes e atribuições
+
+## Capturas e documentos
+
+| ID | Arquivo | Fonte / autoria | Licença ou condições | Uso sugerido e função pedagógica |
+|---|---|---|---|---|
+| IMG-01 | `assets/capturas/google-search-explanation.webp` | Google Search, imagem oficial na página [Learn more – and get more – from Search](https://blog.google/products-and-platforms/products/search/learn-more-and-get-more-from-search/). | Página não declara licença aberta para a captura; © Google. Uso de avaliação/protótipo; obter autorização ou substituir antes de publicação externa. | Slide 03: busca textual e sinais visíveis da explicação de um resultado. |
+| IMG-02 | `assets/capturas/google-scholar-results.webp` | Google Scholar, captura oficial na [página de dicas do Scholar](https://blog.google/products-and-platforms/products/search/tips-google-scholar-expert/). Exemplo de resultados para “cancer”. | Página não declara licença aberta para a captura; © Google. O assunto exibido é incidental ao exemplo de interface; substituir consulta em uso final se for sensível ao contexto. | Slide 03: consulta acadêmica, resultados, relacionados e citações. |
+| IMG-03 | `assets/capturas/google-lens-multisearch.webp` | Google Lens, sequência oficial de busca multimodal por uma peça de roupa na página [Go beyond the search box](https://blog.google/products-and-platforms/products/search/multisearch/). | Página não declara licença aberta para a captura; © Google. Uso de avaliação/protótipo; autorização/substituição necessária para publicação. | Slides 03 e 08: foto real, resultados visuais e refinamento textual (“green”). |
+| IMG-04 | `assets/capturas/youtube-recommendations.pdf` / `.png` | YouTube/Google, PDF oficial [How YouTube recommends videos](https://services.google.com/fh/files/misc/how-youtube-recommends-videos.pdf?hl=en), página 1 renderizada localmente. | Documento oficial de produto; não foi localizada licença Creative Commons para as capturas. © Google/YouTube; revisar direitos antes de redistribuição. | Slide 03: interfaces de recomendações em Home e Up Next; a tela mostra onde surgem, não prova algoritmo baseado em cosseno. |
+| IMG-05 | `assets/capturas/nvidia-rag-ui.png` | NVIDIA, screenshot `ui-query-response.png` da documentação [User Interface for NVIDIA RAG Blueprint, versão 2.6](https://docs.nvidia.com/rag/2.6.0/user-interface.html). A própria documentação descreve a UI como amostra de experimentação. | © NVIDIA. A documentação não dá licença aberta para screenshot; uso em protótipo interno/educacional sujeito a revisão para publicação. Não tratar a resposta mostrada como resultado nosso nem como validação da arquitetura. | Slide 03: UI real de uma aplicação de pergunta e resposta com fontes recuperadas. |
+| DOC-01 | `assets/capturas/paper-rag.pdf` / `.png` | Página inicial do artigo de Patrick Lewis et al., “Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks”, [arXiv:2005.11401](https://arxiv.org/abs/2005.11401). | A página pública é acessível, mas a cópia consultada não foi verificada como CC0/CC-BY; direitos permanecem com autores/editora conforme a versão. Usada como miniatura documental com atribuição; revisar antes de publicação. | Slide 17: representa um documento-fonte real na etapa de indexação/consulta; não é evidência de um resultado gerado. |
+| IMG-06 | Cópia em `prototipos/*/images/p3-ranking.png` | Repositório do projeto, figura `figuras/p3/07_comparacao_rankings_bow_tfidf.png`, commit P3 `4c9dee1`. | Artefato científico do projeto. Preservar sem modificar valores, rótulos e cores. | Slides 03 e 09: comparação observada em P3; experimento didático, não benchmark. |
+| IMG-07 | Cópias `p6-svd.png`, `p6-photo.png` | Repositório do projeto, `figuras/p6/01_decomposicao_svd_visual.png` e `figuras/p6/06_compressao_imagem_svd.png`, commit P6 `3334617`. | Diagramas/execução P6. Fotografia `flower.jpg` carregada do conjunto público de amostras scikit-learn sob CC0/domínio público, conforme documentação do notebook P6; números preservados. | Slide 14: matrizes na SVD econômica e fotografia real com aproximações de posto reduzido. |
+
+## Referência de cor sem redistribuição
+
+| ID | Referência | Autoria / direitos | Uso |
+|---|---|---|---|
+| REF-01 | Capa de **Álgebra Linear**, Alfredo Steinbruch e Paulo Winterle, 2ª ed., Pearson Makron Books, 1987. Cópia consultada na [página da biblioteca UFAM](https://eng-eletrica-ufam.webnode.page/biblioteca/eng-eletrica-eletronica/a1%C2%B0-periodo/iem012-algebra-linear-i/); registros: [Google Books](https://books.google.com.br/books?id=q36CPgAACAAJ), [IFTM](https://biblioteca.iftm.edu.br/Acervo/Detalhe/263). | Capa protegida por direitos autorais; não copiada ao projeto. Foi usada para amostragem de cor e estudo de grade/vetor. | Inspiração editorial, paleta `#032D4E` / `#F8E008` e motivo de malha/rotação vetorial.
+
+## Procedência local e verificação
+
+- Figuras P3/P6 foram copiadas do repositório para os projetos de protótipo. Os arquivos originais em `figuras/` não foram editados.
+- Capturas são arquivos reais baixados de páginas oficiais. Nenhuma captura de interface foi simulada ou alterada por IA.
+- As miniaturas PDF foram criadas localmente por `pdftoppm`; `paper-rag.png` é a página 1 do PDF público.
+- As capturas de produto não têm licença reutilizável verificada. Para a apresentação definitiva, priorizar captura própria autorizada, material CC/PD ou autorização explícita; esta limitação não foi escondida.
