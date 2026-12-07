@@ -18,7 +18,7 @@ Projeto acadêmico da disciplina de Álgebra Linear do IFCE: **Recuperação da 
 | **P3** | Ponderação TF-IDF e transformações lineares diagonais | Transformação linear $T(x)=D_{\mathrm{IDF}}x$, núcleo, imagem, posto, inversa, normalização de colunas | 9–10 | Aprovada (ressalva fechada na P4) |
 | **P4** | Matriz de Gram e similaridade documento-documento | Produto matricial $G = A^T A$, simetria, semidefinição positiva, núcleo, posto, $C = \hat{A}^T\hat{A}$ e aplicações | 12 | Validada na entrada da P5 |
 | **P5** | Autovalores, autovetores, diagonalização e PageRank | Teorema espectral ($G = Q \Lambda Q^T$), $M v = \lambda v$, PageRank ($M r = r$) | 12–13 | Concluída (PASS) |
-| **P6** | SVD, aproximação de posto reduzido e LSI | $A = U \Sigma V^T$, projeções ortogonais ($U_k^T q$, $U_k^T A$), posto $k$ | 14–15 | Pendente |
+| **P6** | SVD, aproximação de posto reduzido e LSI | $A = U \Sigma V^T$, projeções ortogonais ($U_k^T q$, $U_k^T A$), posto $k$, Eckart–Young–Mirsky | 14–15 | Concluída (PASS) |
 | **P7** | Embeddings neurais e busca semântica | Espaços vetoriais densos, geometria de similaridade, comparação com LSI | 16 | Pendente |
 | **P8** | Arquitetura RAG (Recuperação + Contexto + Geração) | Busca vetorial como motor de recuperação em sistemas RAG | 17–18 | Pendente |
 | **P9** | Avaliação experimental reproduzível | Métricas de recuperação sobre coleção com relevância definida previamente | 19 | Pendente |
