@@ -1,0 +1,248 @@
+{
+  "projeto": "trabalho-algebra (IFCE — Álgebra Linear aplicada à Recuperação da Informação)",
+  "versao": "1.0.0",
+  "data_atualizacao": "2026-12-07",
+  "nota_paleta": "As figuras reutilizam a configuração visual didática centralizada dos notebooks (azul primário #1f4e79, laranja secundário #c55a11, verde destaque #2e7d32, cinza neutro #595959), sem declarar uma paleta definitiva de slides (reservada às etapas futuras de apresentação).",
+  "figuras": [
+    {
+      "arquivo_png": "figuras/p5/01_espectro_gram_p1.png",
+      "arquivo_svg": "figuras/p5/01_espectro_gram_p1.svg",
+      "fase": "P5",
+      "conceito_demonstrado": "Autovalores não negativos da matriz de Gram simétrica G = A^T A e efeito de dependência linear (lambda = 0)",
+      "origem": "Gerado por notebooks/04_autovetores_pagerank.ipynb a partir de src/espectral.py",
+      "interpretacao": "Ilustra o Teorema Espectral (G = Q Lambda Q^T) no exemplo manual da P1 e no caso singular com documento duplicado.",
+      "slide_sugerido": 12,
+      "limitacoes": "Exemplo didático de dimensão 3x3 e 4x4; não substitui análise de espectro em grandes corpora."
+    },
+    {
+      "arquivo_png": "figuras/p5/02_grafo_paginas_pagerank.png",
+      "arquivo_svg": "figuras/p5/02_grafo_paginas_pagerank.svg",
+      "fase": "P5",
+      "conceito_demonstrado": "Grafo direcionado de páginas web com nó sem saída (dangling node P6*) e autoridade estrutural",
+      "origem": "Gerado por notebooks/04_autovetores_pagerank.ipynb a partir de src/pagerank.py",
+      "interpretacao": "Mostra como links recebidos de páginas importantes aumentam o escore estacionário do PageRank.",
+      "slide_sugerido": 13,
+      "limitacoes": "Modelo clássico de 6 páginas; não reproduz sinais modernos do Google Search."
+    },
+    {
+      "arquivo_png": "figuras/p5/03_matrizes_adjacencia_transicao_google.png",
+      "arquivo_svg": "figuras/p5/03_matrizes_adjacencia_transicao_google.svg",
+      "fase": "P5",
+      "conceito_demonstrado": "Passagem da matriz de adjacência W para transição estocástica P e matriz Google M = alpha P + (1 - alpha) v 1^T",
+      "origem": "Gerado por notebooks/04_autovetores_pagerank.ipynb a partir de src/pagerank.py",
+      "interpretacao": "Evidencia o tratamento de dangling nodes e a positividade estrita garantida pelo teleporte (alpha = 0,85).",
+      "slide_sugerido": 13,
+      "limitacoes": "Representação densa adequada apenas para grafos pequenos."
+    },
+    {
+      "arquivo_png": "figuras/p5/04_evolucao_e_ranking_pagerank.png",
+      "arquivo_svg": "figuras/p5/04_evolucao_e_ranking_pagerank.svg",
+      "fase": "P5",
+      "conceito_demonstrado": "Convergência da iteração de potência r^(k+1) = M r^(k) para o autovetor dominante (lambda = 1) e ranking final",
+      "origem": "Gerado por notebooks/04_autovetores_pagerank.ipynb a partir de src/pagerank.py",
+      "interpretacao": "Demonstra convergência em 34 iterações (tol=1e-12) e concordância com solução espectral e sistema linear.",
+      "slide_sugerido": 13,
+      "limitacoes": "Ranking depende apenas da topologia de links, independente de consulta textual."
+    },
+    {
+      "arquivo_png": "figuras/p5/05_efeito_link_e_fator_alpha.png",
+      "arquivo_svg": "figuras/p5/05_efeito_link_e_fator_alpha.svg",
+      "fase": "P5",
+      "conceito_demonstrado": "Sensibilidade do ranking à adição de um link (P3 -> P6*) e impacto de alpha na velocidade de convergência",
+      "origem": "Gerado por notebooks/04_autovetores_pagerank.ipynb a partir de src/pagerank.py",
+      "interpretacao": "Mostra que valores maiores de alpha aproximam o segundo autovalor de 1 e aumentam as iterações necessárias.",
+      "slide_sugerido": 13,
+      "limitacoes": "Análise paramétrica sobre um único grafo didático de 6 nós."
+    },
+    {
+      "arquivo_png": "figuras/p6/01_decomposicao_svd_visual.png",
+      "arquivo_svg": "figuras/p6/01_decomposicao_svd_visual.svg",
+      "fase": "P6",
+      "conceito_demonstrado": "Fatoração matricial A = U Sigma V^T e truncamento de posto k (A_k = U_k Sigma_k V_k^T)",
+      "origem": "Gerado por notebooks/05_svd_lsi.ipynb a partir de src/svd.py",
+      "interpretacao": "Visualiza as dimensões de U, Sigma e V^T em matrizes retangulares termo-documento.",
+      "slide_sugerido": 14,
+      "limitacoes": "Diagrama conceitual didático; não exibe valores individuais de matrizes grandes."
+    },
+    {
+      "arquivo_png": "figuras/p6/02_valores_singulares_energia_erro.png",
+      "arquivo_svg": "figuras/p6/02_valores_singulares_energia_erro.svg",
+      "fase": "P6",
+      "conceito_demonstrado": "Espectro de valores singulares sigma_i, energia espectral acumulada R_k e erro de Frobenius ||B - B_k||_F",
+      "origem": "Gerado por notebooks/05_svd_lsi.ipynb a partir de src/svd.py e src/lsi.py",
+      "interpretacao": "Conecta o teorema de Eckart-Young-Mirsky à escolha do posto reduzido k.",
+      "slide_sugerido": 14,
+      "limitacoes": "Energia espectral R_k não equivale a percentual garantido de significado semântico preservado."
+    },
+    {
+      "arquivo_png": "figuras/p6/03_projecao_3d_para_2d.png",
+      "arquivo_svg": "figuras/p6/03_projecao_3d_para_2d.svg",
+      "fase": "P6",
+      "conceito_demonstrado": "Projeção ortogonal P_2 = U_2 U_2^T de R^3 em R^2, ortogonalidade do resíduo e núcleo não trivial",
+      "origem": "Gerado por notebooks/05_svd_lsi.ipynb a partir de src/svd.py",
+      "interpretacao": "Mostra geometricamente a informação descartada (ker P_2) e por que a projeção reduzida não é invertível.",
+      "slide_sugerido": 14,
+      "limitacoes": "Ilustração em R^3 para intuição visual de fenômenos que ocorrem em alta dimensão."
+    },
+    {
+      "arquivo_png": "figuras/p6/04_documentos_espaco_latente_lsi.png",
+      "arquivo_svg": "figuras/p6/04_documentos_espaco_latente_lsi.svg",
+      "fase": "P6",
+      "conceito_demonstrado": "Documentos e consultas projetados no subespaço latente Z = U_k^T B e z_q = U_k^T q_tfidf",
+      "origem": "Gerado por notebooks/05_svd_lsi.ipynb a partir de src/lsi.py",
+      "interpretacao": "Evidencia o agrupamento de sinônimos ('carro' e 'automóvel') pela coocorrência na coleção.",
+      "slide_sugerido": 15,
+      "limitacoes": "LSI depende de coocorrências presentes na coleção e falha em consultas totalmente OOV."
+    },
+    {
+      "arquivo_png": "figuras/p6/05_comparacao_rankings_bow_tfidf_lsi.png",
+      "arquivo_svg": "figuras/p6/05_comparacao_rankings_bow_tfidf_lsi.svg",
+      "fase": "P6",
+      "conceito_demonstrado": "Comparação de rankings BoW, TF-IDF e LSI em sinonímia, polissemia e consulta OOV",
+      "origem": "Gerado por notebooks/05_svd_lsi.ipynb a partir de src/lsi.py",
+      "interpretacao": "Demonstra ganho do LSI em sinonímia ('automóvel'), sensibilidade a k em polissemia e retorno vazio em OOV.",
+      "slide_sugerido": 15,
+      "limitacoes": "Coleção didática controlada de 8 documentos; não é benchmark estatístico."
+    },
+    {
+      "arquivo_png": "figuras/p6/06_compressao_imagem_svd.png",
+      "arquivo_svg": "figuras/p6/06_compressao_imagem_svd.svg",
+      "fase": "P6",
+      "conceito_demonstrado": "Aproximação matricial de posto baixo em fotografia real (flower.jpg, 214x320) com k = 5, 20, 50 e 100",
+      "origem": "Gerado por notebooks/05_svd_lsi.ipynb usando imagem CC0 do scikit-learn",
+      "interpretacao": "Mostra compromisso visual entre erro relativo de Frobenius e parâmetros teóricos k(h + w + 1).",
+      "slide_sugerido": 14,
+      "limitacoes": "Redução teórica de parâmetros não equivale diretamente à taxa real de compressão JPEG/PNG."
+    },
+    {
+      "arquivo_png": "figuras/p7/01_geometria_embeddings_pca_2d.png",
+      "arquivo_svg": "figuras/p7/01_geometria_embeddings_pca_2d.svg",
+      "fase": "P7",
+      "conceito_demonstrado": "Projeção PCA 2D de embeddings densos de R^384 (paraphrase-multilingual-MiniLM-L12-v2) com consultas projetadas",
+      "origem": "Gerado por notebooks/06_embeddings_busca_semantica.ipynb a partir de src/embeddings.py",
+      "interpretacao": "Evidencia agrupamento temático de documentos e proximidade da paráfrase Q1 ao documento D04.",
+      "slide_sugerido": 16,
+      "limitacoes": "PC1 + PC2 retêm 40,4% da variância; apenas visualização (o ranking real usa todas as 384 dimensões)."
+    },
+    {
+      "arquivo_png": "figuras/p7/02_matriz_similaridade_embeddings.png",
+      "arquivo_svg": "figuras/p7/02_matriz_similaridade_embeddings.svg",
+      "fase": "P7",
+      "conceito_demonstrado": "Comparação da matriz de Gram de similaridade lexical TF-IDF (m=132) vs. embeddings densos D_hat^T D_hat (d=384)",
+      "origem": "Gerado por notebooks/06_embeddings_busca_semantica.ipynb a partir de src/embeddings.py",
+      "interpretacao": "Revela blocos semânticos nítidos na diagonal por tema no espaço denso, invisíveis na matriz esparsa.",
+      "slide_sugerido": 16,
+      "limitacoes": "Coleção didática de 12 documentos; similaridades entre blocos não implicam relevância equivalente."
+    },
+    {
+      "arquivo_png": "figuras/p7/03_comparacao_metodos_sucessos_falhas.png",
+      "arquivo_svg": "figuras/p7/03_comparacao_metodos_sucessos_falhas.svg",
+      "fase": "P7",
+      "conceito_demonstrado": "Sucessos e falhas reais de BoW, TF-IDF, LSI e Embeddings em paráfrase, código técnico e negação",
+      "origem": "Gerado por notebooks/06_embeddings_busca_semantica.ipynb a partir de src/embeddings.py",
+      "interpretacao": "Mostra liderança de embeddings em paráfrase (0,89) e sua falha real em negação ('não invertíveis' -> Top-1 D02).",
+      "slide_sugerido": 16,
+      "limitacoes": "Três consultas ilustrativas; generalização quantitativa é investigada na P9."
+    },
+    {
+      "arquivo_png": "figuras/p7/04_recuperacao_visual_e_espaco_compartilhado.png",
+      "arquivo_svg": "figuras/p7/04_recuperacao_visual_e_espaco_compartilhado.svg",
+      "fase": "P7",
+      "conceito_demonstrado": "Ponte de recuperação visual com fotografias reais (CC0 / U.S. Navy PD) e álgebra de cosseno para espaços multimodais (CLIP)",
+      "origem": "Gerado por notebooks/06_embeddings_busca_semantica.ipynb usando sklearn (CC0) e matplotlib (PD)",
+      "interpretacao": "Mostra que a comparação vetorial é idêntica (cosseno), variando o poder semântico do codificador.",
+      "slide_sugerido": 16,
+      "limitacoes": "Pesos CLIP ONNX (~590 MB) não baixados offline; exibe descritores RGB 48D como ponte didática."
+    },
+    {
+      "arquivo_png": "figuras/p8/01_arquitetura_pipeline_rag.png",
+      "arquivo_svg": "figuras/p8/01_arquitetura_pipeline_rag.svg",
+      "fase": "P8",
+      "conceito_demonstrado": "Arquitetura RAG em etapas distinguindo operação linear (s = D_hat^T q_hat) de etapas não lineares (E, Top-K, contexto, LLM)",
+      "origem": "Gerado por notebooks/07_rag.ipynb a partir de src/rag/",
+      "interpretacao": "Situa exatamente onde a Álgebra Linear atua dentro de sistemas modernos de IA generativa.",
+      "slide_sugerido": 17,
+      "limitacoes": "No ambiente offline de validação, o bloco 5 (Gerador LLM) permanece inativo (rag_completo=False)."
+    },
+    {
+      "arquivo_png": "figuras/p8/02_distribuicao_chunks_corpus.png",
+      "arquivo_svg": "figuras/p8/02_distribuicao_chunks_corpus.svg",
+      "fase": "P8",
+      "conceito_demonstrado": "Segmentação reproduzível da coleção P8 (6 documentos -> 48 trechos de até 55 palavras com sobreposição de 12)",
+      "origem": "Gerado por notebooks/07_rag.ipynb sobre datasets/rag_computacao/",
+      "interpretacao": "Garante rastreabilidade por seção e adequação ao limite de 128 tokens do modelo MiniLM.",
+      "slide_sugerido": 17,
+      "limitacoes": "Base técnica autoral de Computação/Álgebra Linear (sem download offline de regulamentos do portal IFCE)."
+    },
+    {
+      "arquivo_png": "figuras/p8/03_similaridades_e_limiar_rag.png",
+      "arquivo_svg": "figuras/p8/03_similaridades_e_limiar_rag.svg",
+      "fase": "P8",
+      "conceito_demonstrado": "Distribuição de similaridades s = D_hat^T q_hat sobre 48 chunks e corte por limiar de evidência (0,45)",
+      "origem": "Gerado por notebooks/07_rag.ipynb a partir de src/rag/recuperacao.py",
+      "interpretacao": "Separa visualmente perguntas respondíveis (0,65–0,70) da pergunta fora da coleção Q4 (0,402 < 0,45).",
+      "slide_sugerido": 18,
+      "limitacoes": "O limiar ótimo depende do modelo de embeddings e da sobreposição lexical de entidades (ex.: sigla IFCE)."
+    },
+    {
+      "arquivo_png": "figuras/p8/04_comparacao_recuperadores_rag.png",
+      "arquivo_svg": "figuras/p8/04_comparacao_recuperadores_rag.svg",
+      "fase": "P8",
+      "conceito_demonstrado": "Comparação de BoW, TF-IDF, LSI(k=6) e Embeddings na recuperação dos trechos da coleção RAG",
+      "origem": "Gerado por notebooks/07_rag.ipynb sobre datasets/rag_computacao/",
+      "interpretacao": "Mostra acerto de Embeddings nas 3 consultas válidas e escore mais contido na consulta fora da base.",
+      "slide_sugerido": 18,
+      "limitacoes": "Mede apenas recuperação (não geração LLM)."
+    },
+    {
+      "arquivo_png": "figuras/p9/01_comparacao_metricas_p9.png",
+      "arquivo_svg": "figuras/p9/01_comparacao_metricas_p9.svg",
+      "fase": "P9",
+      "conceito_demonstrado": "Comparação quantitativa (P@1, P@3, R@5, MRR@5, NDCG@5) entre M1 BoW, M2 TF-IDF, M3 LSI(k=16) e M4 Embeddings",
+      "origem": "Gerado por notebooks/08_avaliacao_experimental.ipynb a partir de resultados/p9/resumo_experimento.json",
+      "interpretacao": "Mostra progressão de NDCG@5 (0,79 -> 0,84 -> 0,85 -> 0,90) no conjunto test (n=18) sem vazamento de dev.",
+      "slide_sugerido": 19,
+      "limitacoes": "Coleção controlada de 30 documentos e 18 consultas de teste; não substitui benchmarks de larga escala."
+    },
+    {
+      "arquivo_png": "figuras/p9/02_desempenho_por_categoria.png",
+      "arquivo_svg": "figuras/p9/02_desempenho_por_categoria.svg",
+      "fase": "P9",
+      "conceito_demonstrado": "Mapa de calor de NDCG@5 por categoria de consulta x método",
+      "origem": "Gerado por notebooks/08_avaliacao_experimental.ipynb a partir de resultados/p9/metricas_por_categoria.csv",
+      "interpretacao": "Expõe que embeddings vencem em paráfrases, mas perdem para métodos lexicais em consultas lexicais simples e para LSI em ambíguas.",
+      "slide_sugerido": 19,
+      "limitacoes": "2 a 3 consultas por categoria no conjunto de teste."
+    },
+    {
+      "arquivo_png": "figuras/p9/03_curva_erro_vs_qualidade_lsi.png",
+      "arquivo_svg": "figuras/p9/03_curva_erro_vs_qualidade_lsi.svg",
+      "fase": "P9",
+      "conceito_demonstrado": "Relação entre erro de reconstrução Frobenius ||B - B_k||_F e qualidade de recuperação LSI (dev vs. test)",
+      "origem": "Gerado por notebooks/08_avaliacao_experimental.ipynb a partir de resultados/p9/varredura_lsi_k.csv",
+      "interpretacao": "Prova empiricamente que menor dimensão não implica melhor recuperação (k=2 colapsa; k*=16 supera k=30).",
+      "slide_sugerido": 19,
+      "limitacoes": "Curva específica à matriz TF-IDF 420x30 desta coleção."
+    },
+    {
+      "arquivo_png": "figuras/p9/04_tempos_e_custo_computacional.png",
+      "arquivo_svg": "figuras/p9/04_tempos_e_custo_computacional.svg",
+      "fase": "P9",
+      "conceito_demonstrado": "Latência separada (codificação vs. busca vetorial, mediana ± IQR em 15 repetições) e parâmetros armazenados",
+      "origem": "Gerado por notebooks/08_avaliacao_experimental.ipynb a partir de resultados/p9/tempos_computacionais.csv",
+      "interpretacao": "Demonstra que o gargalo neural em CPU é a codificação E(q) (~11,25 ms), enquanto a busca linear D_hat^T q_hat leva apenas 0,053 ms.",
+      "slide_sugerido": 19,
+      "limitacoes": "Medido em CPU Intel Core i5-1035G1 sobre n=30 documentos; tempos mudam em coleções maiores ou com GPU."
+    },
+    {
+      "arquivo_png": "figuras/p9/05_estudo_casos_sucesso_e_falha.png",
+      "arquivo_svg": "figuras/p9/05_estudo_casos_sucesso_e_falha.svg",
+      "fase": "P9",
+      "conceito_demonstrado": "Análise qualitativa de casos reais: sucesso semântico (QTEST-09), vitória LSI (QTEST-14) e falha geral (QTEST-11)",
+      "origem": "Gerado por notebooks/08_avaliacao_experimental.ipynb a partir de resultados/p9/analise_erros.json",
+      "interpretacao": "Ilustra de forma transparente que nenhum método resolve todas as consultas.",
+      "slide_sugerido": 19,
+      "limitacoes": "Três exemplos selecionados para ilustrar fenômenos distintos da análise de erros."
+    }
+  ]
+}
