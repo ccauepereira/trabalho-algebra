@@ -1,0 +1,3 @@
+# Dependências adicionais de desenvolvimento e validação independente
+-r requirements.txt
+scikit-learn>=1.4,<2

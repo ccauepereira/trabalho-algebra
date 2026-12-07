@@ -33,6 +33,12 @@ def matriz_termo_documento(documentos: Sequence[str], termos: Sequence[str]) -> 
     return np.column_stack([vetorizar(doc, termos) for doc in documentos])
 
 
+def _garantir_finito(arr: np.ndarray, nome: str) -> None:
+    """Rejeita entradas com NaN ou Inf para manter entradas em R^m finito."""
+    if not np.all(np.isfinite(arr)):
+        raise ValueError(f"{nome} deve conter apenas valores finitos (sem NaN ou Inf).")
+
+
 def produto_escalar(u: ArrayLike, v: ArrayLike) -> float:
     """Calcula u^T v para vetores unidimensionais de mesma dimensão."""
     u_arr, v_arr = np.asarray(u, dtype=float), np.asarray(v, dtype=float)
@@ -40,6 +46,8 @@ def produto_escalar(u: ArrayLike, v: ArrayLike) -> float:
         raise ValueError("Os argumentos devem ser vetores unidimensionais.")
     if u_arr.shape != v_arr.shape:
         raise ValueError("Os vetores devem ter a mesma dimensão.")
+    _garantir_finito(u_arr, "u")
+    _garantir_finito(v_arr, "v")
     return float(np.sum(u_arr * v_arr))
 
 
@@ -67,6 +75,8 @@ def escores_cosseno(A: ArrayLike, q: ArrayLike) -> np.ndarray:
     A_arr, q_arr = np.asarray(A, dtype=float), np.asarray(q, dtype=float)
     if A_arr.ndim != 2 or q_arr.ndim != 1 or A_arr.shape[0] != q_arr.size:
         raise ValueError("Dimensões incompatíveis entre A e q.")
+    _garantir_finito(A_arr, "A")
+    _garantir_finito(q_arr, "q")
     produtos = A_arr.T @ q_arr
     denominadores = np.sqrt(np.sum(A_arr * A_arr, axis=0)) * norma(q_arr)
     escores = np.divide(

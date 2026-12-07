@@ -187,6 +187,40 @@ class TestVetores(unittest.TestCase):
         with self.assertRaises(ValueError):
             ranking_lexical(self.A, np.ones(2), k=0)
 
+    def test_rejeita_nan_e_inf(self):
+        for invalido in [np.nan, np.inf, -np.inf]:
+            with self.assertRaises(ValueError):
+                produto_escalar([invalido, 1.0], [1.0, 2.0])
+            with self.assertRaises(ValueError):
+                produto_escalar([1.0, 2.0], [1.0, invalido])
+            with self.assertRaises(ValueError):
+                norma([invalido, 1.0])
+            with self.assertRaises(ValueError):
+                cosseno([invalido, 1.0], [1.0, 0.0])
+            with self.assertRaises(ValueError):
+                escores_cosseno(np.array([[invalido, 1.0], [0.0, 1.0]]), [1.0, 0.0])
+            with self.assertRaises(ValueError):
+                escores_cosseno(self.A, [invalido, 0.0, 1.0])
+            with self.assertRaises(ValueError):
+                ranking_lexical(self.A, [invalido, 0.0, 1.0])
+
+    def test_escalamento_positivo_produto_escalar(self):
+        # q^T(alpha d) = alpha (q^T d): efeito depende de alpha e do sinal de q^T d
+        q = np.array([1.0, 0.0, 1.0])
+        d_pos = np.array([2.0, 0.0, 3.0])
+        d_neg = np.array([-2.0, 0.0, -3.0])
+        d_ort = np.array([0.0, 4.0, 0.0])
+        for alpha in [0.5, 2.0]:
+            self.assertAlmostEqual(
+                produto_escalar(q, alpha * d_pos), alpha * produto_escalar(q, d_pos), places=12
+            )
+            self.assertAlmostEqual(
+                produto_escalar(q, alpha * d_neg), alpha * produto_escalar(q, d_neg), places=12
+            )
+            self.assertAlmostEqual(produto_escalar(q, alpha * d_ort), 0.0, places=12)
+        self.assertLess(produto_escalar(q, 0.5 * d_pos), produto_escalar(q, d_pos))
+        self.assertLess(produto_escalar(q, 2.0 * d_neg), produto_escalar(q, d_neg))
+
     def test_colecoes_e_vocabulario_vazios(self):
         self.assertEqual(vocabulario([]), [])
         self.assertEqual(vocabulario(["", "!!!"]), [])

@@ -6,10 +6,11 @@ A apresentação de 20 slides e 20 minutos (desenvolvida separadamente no Canva)
 
 ## Estado atual
 
-- **P0 (concluída — em auditoria)**: auditoria da base matemática e computacional, correções de rigor, ampliação de testes, validação integral do notebook e documentação de governança.
-- **Núcleo P1/P2 (validado em P0)**: vetorização por frequências, matriz termo-documento ($A \in \mathbb{R}^{m \times n}$ com documentos em colunas), produto escalar, norma euclidiana, similaridade do cosseno e ranking lexical.
-- **Próximas fases (P3–P12)**: TF-IDF, matriz de Gram, autovetores/diagonalização, SVD/LSI, embeddings, RAG, avaliação experimental e animações científicas com Manim.
-- A coleção atual é apenas um exemplo didático sintético para conferência manual, não um benchmark experimental.
+- **P0 (aprovada — ressalvas fechadas na P3)**: auditoria da base matemática e computacional, política de entradas finitas (`NaN`/`Inf`) e governança.
+- **P1/P2 (consolidadas)**: vetorização por frequências, matriz termo-documento ($A \in \mathbb{R}^{m \times n}$ com documentos em colunas), produto escalar, norma euclidiana, similaridade do cosseno e ranking lexical ([01_busca_vetorial.ipynb](notebooks/01_busca_vetorial.ipynb)).
+- **P3 (concluída — em auditoria)**: TF-IDF suavizado como transformação linear diagonal ($B = D_{\mathrm{IDF}} A$, $q_{\mathrm{TF-IDF}} = D_{\mathrm{IDF}} q$), núcleo, imagem, posto, inversa, geometria em $\mathbb{R}^2$, normalização de colunas, validação cruzada independente com `scikit-learn` e figuras exportadas em PNG/SVG ([02_tfidf_transformacoes_lineares.ipynb](notebooks/02_tfidf_transformacoes_lineares.ipynb), [figuras/p3/](figuras/p3/)).
+- **Próximas fases (P4–P12)**: matriz de Gram, autovetores/diagonalização, SVD/LSI, embeddings, RAG, avaliação experimental e animações científicas com Manim.
+- As coleções atuais são exemplos didáticos para conferência manual e demonstração de propriedades algébricas, não benchmarks experimentais.
 
 ## Como executar
 
@@ -21,6 +22,8 @@ A partir da raiz do repositório, em Python 3.10 ou superior:
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+# Opcional: validação cruzada independente com scikit-learn
+python -m pip install -r requirements-dev.txt
 python -m unittest discover -s tests -v
 python -m jupyter lab
 ```
@@ -31,17 +34,20 @@ python -m jupyter lab
 python -m venv .venv
 .venv\Scripts\activate
 python -m pip install -r requirements.txt
+# Opcional: validação cruzada independente com scikit-learn
+python -m pip install -r requirements-dev.txt
 python -m unittest discover -s tests -v
 python -m jupyter lab
 ```
 
-Abra [01_busca_vetorial.ipynb](notebooks/01_busca_vetorial.ipynb) e execute as células em ordem (o notebook funciona tanto quando aberto a partir da raiz quanto do diretório `notebooks/`).
+Abra [01_busca_vetorial.ipynb](notebooks/01_busca_vetorial.ipynb) ou [02_tfidf_transformacoes_lineares.ipynb](notebooks/02_tfidf_transformacoes_lineares.ipynb) e execute as células em ordem (os notebooks funcionam tanto quando abertos a partir da raiz quanto do diretório `notebooks/`).
 
 ## Documentação
 
 - [Convenções e arquitetura inicial](docs/arquitetura.md)
 - [Roadmap detalhado (P0–P12)](docs/roadmap.md)
 - [Relatório de validação da P0](docs/validacao/P0.md)
+- [Relatório de validação da P3](docs/validacao/P3.md)
 - [Regras de colaboração para agentes de IA](AGENTS.md)
 
-A matemática é implementada explicitamente com NumPy, sem bibliotecas de busca prontas.
+A matemática principal é implementada explicitamente com NumPy em `src/`, sem bibliotecas prontas de busca; o `scikit-learn` (`requirements-dev.txt`) é usado apenas como referência independente nos testes.

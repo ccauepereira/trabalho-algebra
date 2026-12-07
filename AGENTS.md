@@ -24,22 +24,32 @@ Todas as implementações, testes e notebooks devem respeitar estritamente este 
    - $A_{ij}$ representa o peso/frequência do termo $i$ no documento $j$.
    - A consulta $q \in \mathbb{R}^m$ usa exatamente o mesmo vocabulário e a mesma ordem de coordenadas.
 3. **Operações fundamentais**:
-   - Produto escalar canônico em $\mathbb{R}^m$: $u^T v = \sum_{i=1}^m u_i v_i$.
+   - Produto escalar canônico em $\mathbb{R}^m$: $u^T v = \sum_{i=1}^m u_i v_i$. Para $\alpha > 0$, $q^T(\alpha d) = \alpha(q^T d)$: a direção de $d$ é preservada, mas o efeito sobre o valor do produto escalar depende de $\alpha$ e do sinal de $q^T d$.
    - Norma euclidiana: $\|u\|_2 = \sqrt{u^T u}$.
-   - Vetor normalizado (unitário), para $u \neq \mathbf{0}$: $\hat{u} = \frac{u}{\|u\|_2}$, com $\|\hat{u}\|_2 = 1$.
-   - Similaridade do cosseno, **matematicamente definida apenas para $u \neq \mathbf{0}$ e $v \neq \mathbf{0}$**:
-     $$\operatorname{sim}(u, v) = \frac{u^T v}{\|u\|_2 \|v\|_2} = \hat{u}^T \hat{v}.$$
+   - Vetor normalizado (unitário), para $u \neq \mathbf{0}$: $\hat{u} = \frac{u}{\|u\|_2}$, com $\|\hat{u}\|_2 = 1$. A normalização L2 **não** é uma transformação linear em geral.
+   - Similaridade do cosseno e interpretação angular, **matematicamente definidas apenas para vetores não nulos ($u \neq \mathbf{0}$ e $v \neq \mathbf{0}$)**:
+     $$\operatorname{sim}(u, v) = \frac{u^T v}{\|u\|_2 \|v\|_2} = \hat{u}^T \hat{v} = \cos(\theta).$$
    - Ortogonalidade: $u \perp v \iff u^T v = 0$.
    - Produtos escalares em lote entre consulta e documentos: $A^T q \in \mathbb{R}^n$.
-4. **Distinção explícita entre definição matemática e convenção computacional**:
+4. **Ponderação TF-IDF (contrato fixado na P3)**:
+   - Term Frequency (TF): frequência absoluta $\mathrm{TF}(t_i, d_j) = A_{ij}$ (com $A_{ij} \ge 0$).
+   - Document Frequency (DF): $\mathrm{df}_i = \sum_{j=1}^n \mathbf{1}[A_{ij} > 0]$, distinta da frequência total $\sum_j A_{ij}$.
+   - Inverse Document Frequency (IDF) com logaritmo natural e suavização:
+     $$w_i = \mathrm{IDF}(t_i) = 1 + \ln\left(\frac{n + 1}{\mathrm{df}_i + 1}\right) \ge 1.$$
+   - Transformação linear diagonal (com $D_{\mathrm{IDF}} = \operatorname{diag}(w_1, \ldots, w_m)$ fixada pela coleção): $B = D_{\mathrm{IDF}} A$ e $q_{\mathrm{TF-IDF}} = D_{\mathrm{IDF}} q$, implementada via *broadcasting* (`w[:, None] * A`) sem materializar $D_{\mathrm{IDF}} \in \mathbb{R}^{m \times m}$.
+   - Os pesos IDF são calculados **exclusivamente** a partir da coleção $A$; nunca recalcular IDF incluindo a consulta $q$ nem expandir o vocabulário em tempo de busca.
+5. **Distinção explícita entre definição matemática e convenção computacional**:
    - Toda vez que o código adotar uma convenção que não seja uma identidade matemática universal, ela deve ser explicitamente documentada como **convenção computacional**.
-   - **Vetores nulos no cosseno**: matematicamente a razão $0/0$ é indefinida; computacionalmente, `cosseno` e `escores_cosseno` retornam `0.0` quando alguma norma é nula.
+   - **Entradas finitas**: todas as funções numéricas rejeitam `NaN` e `±Inf` com `ValueError`.
+   - **Vetores nulos no cosseno**: matematicamente a razão $0/0$ e o ângulo são indefinidos; computacionalmente, `cosseno` e `escores_cosseno` retornam `0.0` quando alguma norma é nula.
+   - **Normalização de colunas (`normalizar_colunas`)**: colunas nulas ($\|m_j\|_2 = 0$) são preservadas como colunas nulas por convenção computacional explícita.
+   - **Coleção sem documentos ($n = 0$) no IDF**: $\mathrm{df}_i = 0$ e a fórmula suavizada produz $w_i = 1.0$.
    - **Estabilidade numérica do cosseno**: aplica-se recorte (`np.clip`) em $[-1.0, 1.0]$ para neutralizar desvios de arredondamento IEEE 754 (ex.: `1.0000000000000002`).
-   - **Tokenização**: normalização Unicode NFC, `casefold()` e extração de sequências alfanuméricas Unicode (`[^\W_]+`), separando pontuação, hífens e sublinhados.
+   - **Tokenização**: normalização Unicode NFC, `casefold()`, recomposição NFC e extração de sequências alfanuméricas Unicode (`[^\W_]+`), separando pontuação, hífens e sublinhados.
    - **Ordem do vocabulário**: ordem lexicográfica Unicode (`sorted`), não ordenação colacional linguística.
    - **Ranking lexical**: retorna até $k$ pares `(índice, escore)` com `escore > 0.0`; empates exatos preservam a ordem original dos documentos (`kind="stable"`); consultas sem termos no vocabulário produzem vetor nulo e lista vazia `[]`.
-5. **Convenções reservadas para fases futuras (não implementar antes da fase autorizada)**:
-   - Matriz de Gram: $G = A^T A$ (para colunas unitárias, $G_{ij}$ corresponde aos cossenos de pares não nulos).
+6. **Convenções reservadas para fases futuras (não implementar antes da fase autorizada)**:
+   - Matriz de Gram: $G = A^T A$ (para colunas unitárias via `normalizar_colunas`, $G_{ij}$ corresponde aos cossenos de pares não nulos).
    - SVD: $A = U \Sigma V^T$; em LSI, usar a mesma projeção $U_k^T q$ e $U_k^T A$.
    - Embeddings neurais devem ser claramente diferenciados de LSI.
    - RAG deve separar explicitamente recuperação, montagem de contexto e geração.
@@ -74,10 +84,10 @@ Todas as implementações, testes e notebooks devem respeitar estritamente este 
   2. Casos de fronteira (dimensões incompatíveis, rank incorreto, vetores nulos, coleções vazias, vocabulários vazios, termos fora do vocabulário, `k = 0`, `k < 0`, tipos inválidos);
   3. Propriedades matemáticas (simetria, invariância por escalar positivo, inversão por escalar negativo, ortogonalidade, relação com vetores normalizados, comportamento com coordenadas negativas em $\mathbb{R}^m$);
   4. Estabilidade de empates;
-  5. Validação cruzada contra operações equivalentes do NumPy (`np.dot`, `np.linalg.norm`, etc.) com tolerâncias numéricas explícitas (`rtol=1e-12, atol=1e-12`).
+  5. Validação cruzada contra operações equivalentes do NumPy (`np.dot`, `np.linalg.norm`, etc.) e, quando aplicável, bibliotecas de referência independentes (como `scikit-learn` em `requirements-dev.txt`, nunca como implementação principal) com tolerâncias numéricas explícitas (`rtol=1e-12, atol=1e-12`).
 - **Validação obrigatória de notebooks**:
   - Validar schema `nbformat` v4;
-  - Conferir integridade das fórmulas LaTeX em células Markdown (sem escapes duplos `\\` indevidos e delimitadores `$` balanceados);
+  - Conferir sintaxe das fórmulas LaTeX em células Markdown (sem escapes duplos `\\` em comandos e delimitadores `$` balanceados) — **sem confundir verificação textual com inspeção visual efetiva** em JupyterLab/navegador; registrar explicitamente o que pôde ou não ser inspecionado visualmente;
   - Executar integralmente em ordem do início ao fim **a partir da raiz** e **a partir de `notebooks/`**, sem erros;
   - Conferir que todos os valores numéricos exibidos correspondem exatamente às fórmulas e explicações no texto;
   - Manter o foco do notebook em Álgebra Linear aplicada à Recuperação da Informação (não transformar em tutorial genérico de Python).
