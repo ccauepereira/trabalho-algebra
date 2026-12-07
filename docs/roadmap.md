@@ -20,7 +20,7 @@ Projeto acadêmico da disciplina de Álgebra Linear do IFCE: **Recuperação da 
 | **P5** | Autovalores, autovetores, diagonalização e PageRank | Teorema espectral ($G = Q \Lambda Q^T$), $M v = \lambda v$, PageRank ($M r = r$) | 12–13 | Concluída (PASS) |
 | **P6** | SVD, aproximação de posto reduzido e LSI | $A = U \Sigma V^T$, projeções ortogonais ($U_k^T q$, $U_k^T A$), posto $k$, Eckart–Young–Mirsky | 14–15 | Concluída (PASS) |
 | **P7** | Embeddings neurais e busca semântica | Espaços vetoriais densos, geometria de similaridade, comparação com LSI | 16 | Concluída (PASS) |
-| **P8** | Arquitetura RAG (Recuperação + Contexto + Geração) | Busca vetorial como motor de recuperação em sistemas RAG | 17–18 | Pendente |
+| **P8** | Arquitetura RAG (Recuperação + Contexto + Geração) | Busca vetorial como motor de recuperação em sistemas RAG | 17–18 | Parcial (PARTIAL — sem LLM local ativa) |
 | **P9** | Avaliação experimental reproduzível | Métricas de recuperação sobre coleção com relevância definida previamente | 19 | Pendente |
 | **P10** | Animações científicas com Manim | Visualização geométrica de vetores, ângulos, projeções e SVD | Vários | Pendente |
 | **P11** | Integração narrativa e alinhamento com slides | Coesão entre notebooks, figuras, animações e roteiro de 20 minutos | Todos | Pendente |
