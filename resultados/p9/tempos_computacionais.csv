@@ -1,0 +1,5 @@
+metodo,dimensao,parametros_indice,bytes_indice,indexacao_ms,cod_consulta_mediana_ms,cod_consulta_iqr_ms,busca_vetorial_mediana_ms,busca_vetorial_iqr_ms
+M1_BoW,420,12600,100800,7.3168,0.2082,0.0947,0.2061,0.0711
+M2_TFIDF,420,13020,104160,7.7344,0.2248,0.0608,0.1492,0.0472
+M3_LSI_k16,16,7620,60960,7.8644,0.2912,0.0936,0.0829,0.0199
+M4_Embeddings,384,11520,92160,757.2417,11.2501,1.0801,0.0527,0.0125

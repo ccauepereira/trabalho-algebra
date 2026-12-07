@@ -1,0 +1,490 @@
+{
+  "protocolo": {
+    "colecao": "avaliacao_p9_ir_ptbr",
+    "versao": "1.0.0",
+    "semente_fixa": 42,
+    "n_documentos": 30,
+    "vocabulario_m": 420,
+    "n_consultas_dev": 6,
+    "n_consultas_test": 18,
+    "n_consultas_sem_resposta": 2,
+    "k_lsi_escolhido_em_dev": 16,
+    "politica_ranking": {
+      "M1_BoW": "cosseno > 0.0, top_k=5, empates estáveis",
+      "M2_TFIDF": "cosseno > 0.0, top_k=5, IDF fixo na coleção",
+      "M3_LSI": "cosseno > 1e-12, top_k=5, U_k e IDF fixos na coleção",
+      "M4_Embeddings": "cosseno sem corte lexical (limiar=None), top_k=5, L2 normalizado"
+    },
+    "modelo_embeddings": {
+      "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "fonte_onnx": "Qdrant/paraphrase-multilingual-MiniLM-L12-v2-onnx-Q",
+      "revisao": "faf4aa4225822f3bc6376869cb1164e8e3feedd0",
+      "dimensao": 384,
+      "licenca": "apache-2.0",
+      "fastembed_version": "0.9.1"
+    },
+    "ambiente": {
+      "python": "3.12.3",
+      "numpy": "2.5.5",
+      "sistema": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "n_repeticoes_tempo": 15,
+      "carga_modelo_s": 3.2009,
+      "aquecimento_modelo_s": 0.0119
+    }
+  },
+  "metricas_test": {
+    "M1_BoW": {
+      "n_consultas": 18,
+      "P@1": 0.7778,
+      "P@3": 0.3519,
+      "P@5": 0.2444,
+      "R@3": 0.713,
+      "R@5": 0.7778,
+      "MRR@5": 0.8306,
+      "NDCG@5": 0.786
+    },
+    "M2_TFIDF": {
+      "n_consultas": 18,
+      "P@1": 0.8889,
+      "P@3": 0.3704,
+      "P@5": 0.2556,
+      "R@3": 0.7407,
+      "R@5": 0.8148,
+      "MRR@5": 0.9028,
+      "NDCG@5": 0.8423
+    },
+    "M3_LSI_k16": {
+      "n_consultas": 18,
+      "P@1": 0.8889,
+      "P@3": 0.4259,
+      "P@5": 0.2778,
+      "R@3": 0.7963,
+      "R@5": 0.8426,
+      "MRR@5": 0.9167,
+      "NDCG@5": 0.849
+    },
+    "M4_Embeddings": {
+      "n_consultas": 18,
+      "P@1": 0.9444,
+      "P@3": 0.4444,
+      "P@5": 0.3,
+      "R@3": 0.8333,
+      "R@5": 0.8981,
+      "MRR@5": 0.9444,
+      "NDCG@5": 0.9033
+    }
+  },
+  "metricas_por_categoria": [
+    {
+      "categoria": "ambigua",
+      "n_consultas": 2,
+      "M1_BoW_NDCG@5": 0.7498,
+      "M1_BoW_MRR@5": 1.0,
+      "M1_BoW_P@1": 1.0,
+      "M2_TFIDF_NDCG@5": 0.7376,
+      "M2_TFIDF_MRR@5": 1.0,
+      "M2_TFIDF_P@1": 1.0,
+      "M3_LSI_k16_NDCG@5": 0.8888,
+      "M3_LSI_k16_MRR@5": 1.0,
+      "M3_LSI_k16_P@1": 1.0,
+      "M4_Embeddings_NDCG@5": 0.87,
+      "M4_Embeddings_MRR@5": 1.0,
+      "M4_Embeddings_P@1": 1.0
+    },
+    {
+      "categoria": "lexical_simples",
+      "n_consultas": 2,
+      "M1_BoW_NDCG@5": 0.9683,
+      "M1_BoW_MRR@5": 1.0,
+      "M1_BoW_P@1": 1.0,
+      "M2_TFIDF_NDCG@5": 0.9587,
+      "M2_TFIDF_MRR@5": 1.0,
+      "M2_TFIDF_P@1": 1.0,
+      "M3_LSI_k16_NDCG@5": 0.9664,
+      "M3_LSI_k16_MRR@5": 1.0,
+      "M3_LSI_k16_P@1": 1.0,
+      "M4_Embeddings_NDCG@5": 0.8526,
+      "M4_Embeddings_MRR@5": 1.0,
+      "M4_Embeddings_P@1": 1.0
+    },
+    {
+      "categoria": "oov_e_negacao",
+      "n_consultas": 3,
+      "M1_BoW_NDCG@5": 0.9322,
+      "M1_BoW_MRR@5": 1.0,
+      "M1_BoW_P@1": 1.0,
+      "M2_TFIDF_NDCG@5": 0.9322,
+      "M2_TFIDF_MRR@5": 1.0,
+      "M2_TFIDF_P@1": 1.0,
+      "M3_LSI_k16_NDCG@5": 0.8962,
+      "M3_LSI_k16_MRR@5": 1.0,
+      "M3_LSI_k16_P@1": 1.0,
+      "M4_Embeddings_NDCG@5": 0.9816,
+      "M4_Embeddings_MRR@5": 1.0,
+      "M4_Embeddings_P@1": 1.0
+    },
+    {
+      "categoria": "parafrase",
+      "n_consultas": 3,
+      "M1_BoW_NDCG@5": 0.2108,
+      "M1_BoW_MRR@5": 0.15,
+      "M1_BoW_P@1": 0.0,
+      "M2_TFIDF_NDCG@5": 0.4399,
+      "M2_TFIDF_MRR@5": 0.4167,
+      "M2_TFIDF_P@1": 0.3333,
+      "M3_LSI_k16_NDCG@5": 0.42,
+      "M3_LSI_k16_MRR@5": 0.5,
+      "M3_LSI_k16_P@1": 0.3333,
+      "M4_Embeddings_NDCG@5": 0.635,
+      "M4_Embeddings_MRR@5": 0.6667,
+      "M4_Embeddings_P@1": 0.6667
+    },
+    {
+      "categoria": "polissemia",
+      "n_consultas": 2,
+      "M1_BoW_NDCG@5": 1.0,
+      "M1_BoW_MRR@5": 1.0,
+      "M1_BoW_P@1": 1.0,
+      "M2_TFIDF_NDCG@5": 1.0,
+      "M2_TFIDF_MRR@5": 1.0,
+      "M2_TFIDF_P@1": 1.0,
+      "M3_LSI_k16_NDCG@5": 1.0,
+      "M3_LSI_k16_MRR@5": 1.0,
+      "M3_LSI_k16_P@1": 1.0,
+      "M4_Embeddings_NDCG@5": 1.0,
+      "M4_Embeddings_MRR@5": 1.0,
+      "M4_Embeddings_P@1": 1.0
+    },
+    {
+      "categoria": "sinonimo",
+      "n_consultas": 3,
+      "M1_BoW_NDCG@5": 0.8191,
+      "M1_BoW_MRR@5": 0.8333,
+      "M1_BoW_P@1": 0.6667,
+      "M2_TFIDF_NDCG@5": 0.9421,
+      "M2_TFIDF_MRR@5": 1.0,
+      "M2_TFIDF_P@1": 1.0,
+      "M3_LSI_k16_NDCG@5": 0.9322,
+      "M3_LSI_k16_MRR@5": 1.0,
+      "M3_LSI_k16_P@1": 1.0,
+      "M4_Embeddings_NDCG@5": 1.0,
+      "M4_Embeddings_MRR@5": 1.0,
+      "M4_Embeddings_P@1": 1.0
+    },
+    {
+      "categoria": "termo_raro",
+      "n_consultas": 3,
+      "M1_BoW_NDCG@5": 0.9421,
+      "M1_BoW_MRR@5": 1.0,
+      "M1_BoW_P@1": 1.0,
+      "M2_TFIDF_NDCG@5": 0.9421,
+      "M2_TFIDF_MRR@5": 1.0,
+      "M2_TFIDF_P@1": 1.0,
+      "M3_LSI_k16_NDCG@5": 0.9421,
+      "M3_LSI_k16_MRR@5": 1.0,
+      "M3_LSI_k16_P@1": 1.0,
+      "M4_Embeddings_NDCG@5": 0.988,
+      "M4_Embeddings_MRR@5": 1.0,
+      "M4_Embeddings_P@1": 1.0
+    }
+  ],
+  "varredura_lsi": [
+    {
+      "k": 2,
+      "energia_preservada": 0.1306,
+      "erro_frobenius": 77.7564,
+      "dev_MRR@5": 0.2278,
+      "dev_NDCG@5": 0.2576,
+      "test_MRR@5_referencia": 0.1889,
+      "test_NDCG@5_referencia": 0.1558
+    },
+    {
+      "k": 4,
+      "energia_preservada": 0.2172,
+      "erro_frobenius": 73.7809,
+      "dev_MRR@5": 0.6167,
+      "dev_NDCG@5": 0.6183,
+      "test_MRR@5_referencia": 0.537,
+      "test_NDCG@5_referencia": 0.5592
+    },
+    {
+      "k": 6,
+      "energia_preservada": 0.2981,
+      "erro_frobenius": 69.8659,
+      "dev_MRR@5": 0.7222,
+      "dev_NDCG@5": 0.6954,
+      "test_MRR@5_referencia": 0.6685,
+      "test_NDCG@5_referencia": 0.6704
+    },
+    {
+      "k": 8,
+      "energia_preservada": 0.3721,
+      "erro_frobenius": 66.0799,
+      "dev_MRR@5": 0.75,
+      "dev_NDCG@5": 0.7423,
+      "test_MRR@5_referencia": 0.8333,
+      "test_NDCG@5_referencia": 0.7721
+    },
+    {
+      "k": 12,
+      "energia_preservada": 0.5076,
+      "erro_frobenius": 58.5178,
+      "dev_MRR@5": 0.8333,
+      "dev_NDCG@5": 0.7754,
+      "test_MRR@5_referencia": 0.9167,
+      "test_NDCG@5_referencia": 0.8581
+    },
+    {
+      "k": 16,
+      "energia_preservada": 0.6315,
+      "erro_frobenius": 50.6203,
+      "dev_MRR@5": 0.875,
+      "dev_NDCG@5": 0.8754,
+      "test_MRR@5_referencia": 0.9167,
+      "test_NDCG@5_referencia": 0.849
+    },
+    {
+      "k": 20,
+      "energia_preservada": 0.7479,
+      "erro_frobenius": 41.8712,
+      "dev_MRR@5": 0.875,
+      "dev_NDCG@5": 0.8577,
+      "test_MRR@5_referencia": 0.9167,
+      "test_NDCG@5_referencia": 0.8362
+    },
+    {
+      "k": 25,
+      "energia_preservada": 0.8811,
+      "erro_frobenius": 28.7507,
+      "dev_MRR@5": 0.875,
+      "dev_NDCG@5": 0.8577,
+      "test_MRR@5_referencia": 0.9,
+      "test_NDCG@5_referencia": 0.8322
+    },
+    {
+      "k": 30,
+      "energia_preservada": 1.0,
+      "erro_frobenius": 0.0,
+      "dev_MRR@5": 0.8333,
+      "dev_NDCG@5": 0.7754,
+      "test_MRR@5_referencia": 0.9028,
+      "test_NDCG@5_referencia": 0.8423
+    }
+  ],
+  "tempos_computacionais": [
+    {
+      "metodo": "M1_BoW",
+      "dimensao": 420,
+      "parametros_indice": 12600,
+      "bytes_indice": 100800,
+      "indexacao_ms": 7.3168,
+      "cod_consulta_mediana_ms": 0.2082,
+      "cod_consulta_iqr_ms": 0.0947,
+      "busca_vetorial_mediana_ms": 0.2061,
+      "busca_vetorial_iqr_ms": 0.0711
+    },
+    {
+      "metodo": "M2_TFIDF",
+      "dimensao": 420,
+      "parametros_indice": 13020,
+      "bytes_indice": 104160,
+      "indexacao_ms": 7.7344,
+      "cod_consulta_mediana_ms": 0.2248,
+      "cod_consulta_iqr_ms": 0.0608,
+      "busca_vetorial_mediana_ms": 0.1492,
+      "busca_vetorial_iqr_ms": 0.0472
+    },
+    {
+      "metodo": "M3_LSI_k16",
+      "dimensao": 16,
+      "parametros_indice": 7620,
+      "bytes_indice": 60960,
+      "indexacao_ms": 7.8644,
+      "cod_consulta_mediana_ms": 0.2912,
+      "cod_consulta_iqr_ms": 0.0936,
+      "busca_vetorial_mediana_ms": 0.0829,
+      "busca_vetorial_iqr_ms": 0.0199
+    },
+    {
+      "metodo": "M4_Embeddings",
+      "dimensao": 384,
+      "parametros_indice": 11520,
+      "bytes_indice": 92160,
+      "indexacao_ms": 757.2417,
+      "cod_consulta_mediana_ms": 11.2501,
+      "cod_consulta_iqr_ms": 1.0801,
+      "busca_vetorial_mediana_ms": 0.0527,
+      "busca_vetorial_iqr_ms": 0.0125
+    }
+  ],
+  "consultas_sem_resposta": {
+    "M1_BoW": [
+      {
+        "id": "QUNANS-01",
+        "texto": "receita tradicional de bolo de cenoura com cobertura de chocolate",
+        "n_retornados": 5,
+        "max_escore": 0.75,
+        "top3": [
+          [
+            "D24",
+            0.75
+          ],
+          [
+            "D19",
+            0.5582
+          ],
+          [
+            "D28",
+            0.5582
+          ]
+        ]
+      },
+      {
+        "id": "QUNANS-02",
+        "texto": "campeonato brasileiro de futebol escalação do time na final",
+        "n_retornados": 5,
+        "max_escore": 0.4564,
+        "top3": [
+          [
+            "D24",
+            0.4564
+          ],
+          [
+            "D25",
+            0.3873
+          ],
+          [
+            "D18",
+            0.3464
+          ]
+        ]
+      }
+    ],
+    "M2_TFIDF": [
+      {
+        "id": "QUNANS-01",
+        "texto": "receita tradicional de bolo de cenoura com cobertura de chocolate",
+        "n_retornados": 5,
+        "max_escore": 0.3493,
+        "top3": [
+          [
+            "D12",
+            0.3493
+          ],
+          [
+            "D24",
+            0.3169
+          ],
+          [
+            "D10",
+            0.2317
+          ]
+        ]
+      },
+      {
+        "id": "QUNANS-02",
+        "texto": "campeonato brasileiro de futebol escalação do time na final",
+        "n_retornados": 5,
+        "max_escore": 0.2831,
+        "top3": [
+          [
+            "D18",
+            0.2831
+          ],
+          [
+            "D25",
+            0.1777
+          ],
+          [
+            "D02",
+            0.1616
+          ]
+        ]
+      }
+    ],
+    "M3_LSI_k16": [
+      {
+        "id": "QUNANS-01",
+        "texto": "receita tradicional de bolo de cenoura com cobertura de chocolate",
+        "n_retornados": 5,
+        "max_escore": 0.7786,
+        "top3": [
+          [
+            "D24",
+            0.7786
+          ],
+          [
+            "D22",
+            0.6687
+          ],
+          [
+            "D28",
+            0.5746
+          ]
+        ]
+      },
+      {
+        "id": "QUNANS-02",
+        "texto": "campeonato brasileiro de futebol escalação do time na final",
+        "n_retornados": 5,
+        "max_escore": 0.8369,
+        "top3": [
+          [
+            "D18",
+            0.8369
+          ],
+          [
+            "D25",
+            0.5164
+          ],
+          [
+            "D22",
+            0.4889
+          ]
+        ]
+      }
+    ],
+    "M4_Embeddings": [
+      {
+        "id": "QUNANS-01",
+        "texto": "receita tradicional de bolo de cenoura com cobertura de chocolate",
+        "n_retornados": 5,
+        "max_escore": 0.0203,
+        "top3": [
+          [
+            "D11",
+            0.0203
+          ],
+          [
+            "D15",
+            0.0133
+          ],
+          [
+            "D28",
+            0.0105
+          ]
+        ]
+      },
+      {
+        "id": "QUNANS-02",
+        "texto": "campeonato brasileiro de futebol escalação do time na final",
+        "n_retornados": 5,
+        "max_escore": 0.128,
+        "top3": [
+          [
+            "D07",
+            0.128
+          ],
+          [
+            "D01",
+            0.121
+          ],
+          [
+            "D06",
+            0.096
+          ]
+        ]
+      }
+    ]
+  }
+}
