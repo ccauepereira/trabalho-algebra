@@ -1,0 +1,399 @@
+% !TeX program = pdflatex
+% Primeira Prova Visual — 5 Slides-Piloto (Slides 1, 4, 5, 11 e 15)
+% Apresentação acadêmica: Recuperação da Informação (IFCE — Álgebra Linear)
+% Motor: LaTeX Beamer (aspectratio=169) | Estética editorial universitária europeia
+
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+% Tipografia acadêmica tradicional (Latin Modern + matemática serifada)
+\usefonttheme{professionalfonts}
+\usefonttheme[onlymath]{serif}
+
+% Paleta editorial aprovada (marfim claro, grafite, azul Prússia, ocre/laranja queimado, verde sálvia)
+\definecolor{Marfim}{HTML}{F7F6F1}
+\definecolor{Papel}{HTML}{FFFFFF}
+\definecolor{Grafite}{HTML}{1E242B}
+\definecolor{AzulPrussia}{HTML}{1B3A5C}
+\definecolor{Ocre}{HTML}{C2591A}
+\definecolor{VerdeSalvia}{HTML}{2D6A4F}
+\definecolor{Ardosia}{HTML}{5E6B78}
+\definecolor{LinhaSuave}{HTML}{DDD8CE}
+\definecolor{FundoCaixa}{HTML}{EFECE4}
+\definecolor{FundoVerde}{HTML}{EAF3EE}
+\definecolor{FundoOcre}{HTML}{FBF1EA}
+
+% Configuração limpa do Beamer (sem marcas externas)
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{background canvas}{bg=Marfim}
+\setbeamercolor{normal text}{fg=Grafite}
+\setbeamercolor{frametitle}{fg=AzulPrussia,bg=Marfim}
+\setbeamercolor{title}{fg=AzulPrussia}
+\setbeamercolor{subtitle}{fg=Grafite}
+\setbeamercolor{itemize item}{fg=Ocre}
+\setbeamercolor{itemize subitem}{fg=AzulPrussia}
+\setbeamerfont{frametitle}{series=\bfseries,size=\Large}
+\setbeamerfont{framesubtitle}{series=\mdseries,size=\small}
+
+\setbeamersize{text margin left=0.72cm,text margin right=0.72cm}
+
+% Cabeçalho sobriedade editorial com filete fino
+\setbeamertemplate{frametitle}{%
+  \vspace*{0.22cm}%
+  \begin{minipage}{\textwidth}%
+    \usebeamerfont{frametitle}\insertframetitle\par%
+    \ifx\insertframesubtitle\@empty\else%
+      \vspace*{0.04cm}%
+      {\usebeamerfont{framesubtitle}\color{Ardosia}\insertframesubtitle\par}%
+    \fi%
+    \vspace*{0.10cm}%
+    {\color{LinhaSuave}\hrule height 0.7pt}%
+  \end{minipage}%
+}
+
+% Rodapé discreto com número do slide no roteiro de 20 slides e apresentador
+\newcommand{\rodapeinfo}[2]{%
+  \setbeamertemplate{footline}{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \draw[LinhaSuave,line width=0.5pt]
+        ([xshift=0.72cm,yshift=0.52cm]current page.south west) --
+        ([xshift=-0.72cm,yshift=0.52cm]current page.south east);
+      \node[anchor=west,font=\scriptsize,text=Ardosia]
+        at ([xshift=0.72cm,yshift=0.27cm]current page.south west)
+        {IFCE $\cdot$ Álgebra Linear \quad|\quad #1};
+      \node[anchor=east,font=\scriptsize\bfseries,text=AzulPrussia]
+        at ([xshift=-0.72cm,yshift=0.27cm]current page.south east)
+        {Slide #2 / 20 \;\normalfont\color{Ardosia}(Piloto)};
+    \end{tikzpicture}%
+  }%
+}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=Ocre,
+  linkcolor=AzulPrussia,
+  pdftitle={Recuperação da Informação — Prova Visual Piloto},
+  pdfauthor={Iudison Marllow Lourenço Rodrigues; Pedro Victor Holanda Cajazeiras},
+}
+
+% ============================================================================
+\begin{document}
+
+% ----------------------------------------------------------------------------
+% SLIDE 1 — CAPA (GEN-01 tratada sem setas sobre o título; sem duração/idioma)
+% ----------------------------------------------------------------------------
+{
+\setbeamertemplate{footline}{}
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    % Ilustração GEN-01 tratada ocupando a metade direita sem interferência de setas
+    \node[anchor=east,inner sep=0pt] at (current page.east) {%
+      \includegraphics[height=\paperheight]{../assets/aprovados/imagens/GEN-01_capa_tratada.png}%
+    };
+
+    % Filete vertical discreto marcando a coluna editorial
+    \draw[Ocre,line width=2.2pt]
+      ([xshift=0.82cm,yshift=-0.95cm]current page.north west) --
+      ([xshift=0.82cm,yshift=-7.95cm]current page.north west);
+
+    % Bloco tipográfico principal na metade esquerda limpa
+    \node[anchor=north west,text width=7.55cm,align=left]
+      at ([xshift=1.16cm,yshift=-0.92cm]current page.north west) {%
+        \raggedright
+        {\footnotesize\bfseries\color{Ardosia}\uppercase{Instituto Federal do Ceará (IFCE)}\par}
+        \vspace{0.05cm}
+        {\footnotesize\color{Ardosia}Bacharelado em Ciência da Computação $\cdot$ Disciplina de Álgebra Linear\par}
+
+        \vspace{0.58cm}
+        {\fontsize{26}{30}\selectfont\bfseries\color{AzulPrussia}Recuperação da\\Informação\par}
+
+        \vspace{0.26cm}
+        {\large\color{Grafite}Da Álgebra Linear à Inteligência\\Artificial Generativa\par}
+
+        \vspace{0.38cm}
+        {\color{Ocre}\rule{2.1cm}{1.2pt}\par}
+
+        \vspace{0.42cm}
+        {\footnotesize\color{Ardosia}Apresentadores\par}
+        \vspace{0.10cm}
+        {\normalsize\bfseries\color{Grafite}Iudison Marllow Lourenço Rodrigues\par}
+        \vspace{0.10cm}
+        {\normalsize\bfseries\color{Grafite}Pedro Victor Holanda Cajazeiras\par}
+      };
+  \end{tikzpicture}
+\end{frame}
+}
+
+% ----------------------------------------------------------------------------
+% SLIDE 4 — O QUE É RAG? (GEN-04 grande, definição antes de qualquer equação, FLOW-02)
+% ----------------------------------------------------------------------------
+\rodapeinfo{Iudison Marllow Lourenço Rodrigues}{4}
+\begin{frame}[t]{O que é RAG?}
+  {Geração Aumentada por Recuperação (\textit{Retrieval-Augmented Generation})}
+  \vspace*{0.04cm}
+
+  % Definição clara em linguagem humana ANTES de qualquer equação
+  \noindent\begin{tikzpicture}
+    \node[fill=Papel,draw=LinhaSuave,rounded corners=2pt,inner xsep=9pt,inner ysep=4.5pt,text width=14.0cm,align=left] {%
+      \raggedright\footnotesize
+      \textbf{\color{AzulPrussia}Definição:} Em vez de depender apenas da memória treinada, um sistema \textbf{\color{Ocre}RAG}
+      primeiro \textbf{recupera trechos relevantes} em uma base externa e depois redige a resposta fundamentada nessas fontes.%
+    };
+  \end{tikzpicture}
+
+  \vspace{0.02cm}
+
+  % Ilustração GEN-04 em tamanho protagonista bem calibrado acima dos quadros
+  \begin{center}
+    \includegraphics[height=3.45cm,trim=50 130 50 130,clip]{../assets/aprovados/imagens/GEN-04.png}
+  \end{center}
+
+  \vspace{-0.18cm}
+
+  % Contraste direto abaixo de cada lado do díptico
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \noindent\begin{tikzpicture}
+        \node[fill=FundoOcre,draw=Ocre!45,rounded corners=2pt,inner xsep=8pt,inner ysep=4pt,text width=6.55cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{Ocre}Sem RAG — responder ``de memória''}\\[1.5pt]
+          {\scriptsize\color{Grafite}Conhecimento congelado no treinamento; maior risco de desatualização e afirmações sem fonte (\textit{alucinações}).}%
+        };
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \noindent\begin{tikzpicture}
+        \node[fill=FundoVerde,draw=VerdeSalvia!50,rounded corners=2pt,inner xsep=8pt,inner ysep=4pt,text width=6.55cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{VerdeSalvia}Com RAG — consultar fontes recuperadas}\\[1.5pt]
+          {\scriptsize\color{Grafite}A \textbf{Álgebra Linear} seleciona os trechos relevantes; o gerador lê a evidência e responde com rastreabilidade.}%
+        };
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+
+  % Integração multimídia opcional (FLOW-02 local + contingência estática)
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north east,fill=FundoCaixa,draw=LinhaSuave,rounded corners=2pt,inner xsep=6pt,inner ysep=2.5pt,font=\scriptsize]
+      at ([xshift=-0.72cm,yshift=-0.30cm]current page.north east) {%
+        \href{run:../assets/videos/otimizados/FLOW-02_apresentacao.mp4}{\color{Ocre}$\blacktriangleright$\;\textbf{Vídeo opcional: FLOW-02} (5\,s, offline)}%
+      };
+  \end{tikzpicture}
+\end{frame}
+
+% ----------------------------------------------------------------------------
+% SLIDE 5 — MATEMÁTICA APLICADA (GEN-05 corrigida + associação às aplicações + destaque Álgebra Linear)
+% ----------------------------------------------------------------------------
+\rodapeinfo{Iudison Marllow Lourenço Rodrigues}{5}
+\begin{frame}[t]{Áreas da Matemática na Recuperação da Informação}
+  {A Álgebra Linear atua como a linguagem estrutural que integra os modelos de busca}
+  \vspace*{0.14cm}
+
+  \begin{columns}[c,onlytextwidth]
+    % Coluna esquerda: duas áreas complementares (sem hifenização quebrada)
+    \begin{column}{0.245\textwidth}
+      \noindent\begin{tikzpicture}
+        \node[fill=Papel,draw=LinhaSuave,rounded corners=2pt,inner sep=6.5pt,text width=3.10cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{AzulPrussia}Probabilidade e Estatística}\\[3pt]
+          {\scriptsize Frequências de termos, ponderação \textbf{TF-IDF} e modelos de incerteza.}%
+        };
+      \end{tikzpicture}
+
+      \vspace{0.58cm}
+
+      \noindent\begin{tikzpicture}
+        \node[fill=Papel,draw=LinhaSuave,rounded corners=2pt,inner sep=6.5pt,text width=3.10cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{AzulPrussia}Teoria dos Grafos}\\[3pt]
+          {\scriptsize Rede de hiperlinks da Web, cadeias de Markov e \textbf{PageRank}.}%
+        };
+      \end{tikzpicture}
+    \end{column}
+
+    % Coluna central protagonista: GEN-05 corrigida + destaque da Álgebra Linear
+    \begin{column}{0.485\textwidth}
+      \centering
+      \includegraphics[width=0.98\textwidth,trim=25 25 25 25,clip]{../assets/aprovados/imagens/GEN-05.png}
+
+      \vspace{0.14cm}
+      \noindent\begin{tikzpicture}
+        \node[fill=FundoOcre,draw=Ocre,line width=0.95pt,rounded corners=2pt,inner xsep=8pt,inner ysep=5pt,text width=6.25cm,align=center] {%
+          {\footnotesize\bfseries\color{Ocre}Eixo central: Álgebra Linear}\\[2pt]
+          {\scriptsize\color{Grafite}Vetores e matrizes $\cdot$ produto escalar e cosseno\\[-1pt]transformações lineares $\cdot$ \mbox{autovetores} $\cdot$ decomposição SVD.}%
+        };
+      \end{tikzpicture}
+    \end{column}
+
+    % Coluna direita: outras duas áreas complementares
+    \begin{column}{0.245\textwidth}
+      \noindent\begin{tikzpicture}
+        \node[fill=Papel,draw=LinhaSuave,rounded corners=2pt,inner sep=6.5pt,text width=3.10cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{AzulPrussia}Geometria Vetorial}\\[3pt]
+          {\scriptsize Normas, ângulos, projeções ortogonais e \textbf{similaridade do cosseno}.}%
+        };
+      \end{tikzpicture}
+
+      \vspace{0.58cm}
+
+      \noindent\begin{tikzpicture}
+        \node[fill=Papel,draw=LinhaSuave,rounded corners=2pt,inner sep=6.5pt,text width=3.10cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{AzulPrussia}Cálculo e Otimização}\\[3pt]
+          {\scriptsize Gradientes e funções de perda no treino de \textbf{\mbox{embeddings} neurais}.}%
+        };
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ----------------------------------------------------------------------------
+% SLIDE 11 — TF-IDF E TRANSFORMAÇÕES LINEARES (TF, DF, IDF -> fórmula diagonal -> gráfico real)
+% ----------------------------------------------------------------------------
+\rodapeinfo{Pedro Victor Holanda Cajazeiras}{11}
+\begin{frame}[t]{TF-IDF e Transformações Lineares}
+  {Ponderar termos raros equivale a esticar eixos e alterar os ângulos do ranking}
+  \vspace*{0.08cm}
+
+  \begin{columns}[T,onlytextwidth]
+    % Esquerda: TF, DF, IDF primeiro -> depois transformação linear diagonal
+    \begin{column}{0.445\textwidth}
+      \noindent\begin{tikzpicture}
+        \node[fill=Papel,draw=LinhaSuave,rounded corners=2pt,inner xsep=8pt,inner ysep=4.5pt,text width=5.90cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{AzulPrussia}1. Os três componentes (antes da fórmula)}\\[2.5pt]
+          {\scriptsize
+            \textbf{\color{Ocre}TF} (\textit{Term Frequency}): frequência do termo no documento ($A_{ij}$).\\[1.5pt]
+            \textbf{\color{Ocre}DF} (\textit{Document Frequency}): número de documentos com o termo ($\mathrm{df}_i$).\\[1.5pt]
+            \textbf{\color{Ocre}IDF} (\textit{Inverse Document Frequency}): reduz o peso de termos comuns e destaca termos raros.%
+          }%
+        };
+      \end{tikzpicture}
+
+      \vspace{0.09cm}
+
+      \noindent\begin{tikzpicture}
+        \node[fill=Papel,draw=AzulPrussia!45,rounded corners=2pt,inner xsep=8pt,inner ysep=4.5pt,text width=5.90cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{AzulPrussia}2. Ponderação e transformação linear diagonal}\\[3pt]
+          {\scriptsize
+            \centering
+            $w_i = 1 + \ln\!\left(\frac{n+1}{\mathrm{df}_i + 1}\right) \ge 1, \qquad \mathbf{q}_{\mathrm{TF\text{-}IDF}} = D_{\mathrm{IDF}} \mathbf{q}$\\[4pt]
+            $D_{\mathrm{IDF}} = \operatorname{diag}(w_1,\dots,w_m), \qquad B = D_{\mathrm{IDF}} A$\\[4pt]
+          }
+          \raggedright
+          {\scriptsize Como $w_i \ge 1 > 0$, $\det(D_{\mathrm{IDF}}) > 0$: $D_{\mathrm{IDF}}$ é \textbf{invertível} ($\ker = \{\mathbf{0}\}$), preserva posto, mas \textbf{\color{Ocre}altera os ângulos} entre vetores.}%
+        };
+      \end{tikzpicture}
+    \end{column}
+
+    % Direita: Resultado real da inversão do ranking + interpretação clara do gráfico
+    \begin{column}{0.535\textwidth}
+      \centering
+      \includegraphics[width=0.98\textwidth]{../assets/reconstruir/REC-04b_tfidf_rankings_comparacao.pdf}
+
+      \vspace{0.08cm}
+      \noindent\begin{tikzpicture}
+        \node[fill=FundoOcre,draw=Ocre!55,rounded corners=2pt,inner xsep=8pt,inner ysep=5pt,text width=7.15cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{Ocre}Significado do gráfico (consulta ``dados rede''):}\\[2pt]
+          {\scriptsize\color{Grafite}Em \textit{Bag of Words}, \textbf{D1} vence por repetir ``dados'' ($0{,}707 > 0{,}500$).
+          Com TF-IDF ($w_{\text{rede}} = 1{,}92 > w_{\text{dados}} = 1{,}22$), \textbf{D2 (``rede protocolo'')} salta para \textbf{1\textsuperscript{o} lugar} ($0{,}596 > 0{,}538$).}%
+        };
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+
+  % Marcador reservado para futura animação Manim MAN-04 (canto superior direito livre)
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north east,fill=FundoCaixa,draw=LinhaSuave,rounded corners=2pt,inner xsep=6pt,inner ysep=2.5pt,font=\scriptsize,text=Ardosia]
+      at ([xshift=-0.72cm,yshift=-0.28cm]current page.north east) {%
+        Animação reservada: \textbf{MAN-04} (deformação em $\mathbb{R}^2$)%
+      };
+  \end{tikzpicture}
+\end{frame}
+
+% ----------------------------------------------------------------------------
+% SLIDE 15 — APLICAÇÕES DA SVD (GEN-07 conceitual + foto original e reconstruções reais P6 GRANDES)
+% ----------------------------------------------------------------------------
+\rodapeinfo{Pedro Victor Holanda Cajazeiras}{15}
+\begin{frame}[t]{Aplicações da SVD: Reconstrução de Fotografias}
+  {A aproximação de posto reduzido $I_k = U_k \Sigma_k V_k^T$ preserva a estrutura visual com menos parâmetros}
+  \vspace*{0.04cm}
+
+  % Faixa superior compacta: introdução conceitual (GEN-07) + explicação algébrica
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \centering
+      \includegraphics[height=1.92cm,trim=35 235 35 235,clip]{../assets/aprovados/imagens/GEN-07.png}\\[-1pt]
+      {\tiny\color{Ardosia}\textit{Esquema conceitual (GEN-07): fotografia em escala de cinza como matriz de pixels.}}
+    \end{column}
+    \begin{column}{0.52\textwidth}
+      \noindent\begin{tikzpicture}
+        \node[fill=Papel,draw=LinhaSuave,rounded corners=2pt,inner xsep=8pt,inner ysep=4.5pt,text width=7.05cm,align=left] {%
+          \raggedright
+          {\footnotesize\bfseries\color{AzulPrussia}Da matriz de pixels à aproximação de posto $k$}\\[1.5pt]
+          {\scriptsize
+            Uma imagem $I \in \mathbb{R}^{h \times w}$ ($214 \times 320 = 68\,480$ pixels) fatora-se como
+            $I = \sum_{i=1}^{r} \sigma_i \mathbf{u}_i \mathbf{v}_i^T$.
+            Reter os $k$ maiores valores singulares produz a \textbf{melhor aproximação de posto $k$}
+            (Eckart--Young--Mirsky), com $k(h + w + 1)$ parâmetros teóricos.%
+          }%
+        };
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.08cm}
+
+  % Faixa inferior PROTAGONISTA: fotografia original + reconstruções reais P6 em tamanho grande e legível!
+  {\footnotesize\bfseries\color{AzulPrussia}Reconstruções reais da P6 — fotografia \texttt{flower.jpg} (CC0, $214 \times 320$ pixels):}\\[2.5pt]
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.192\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{../assets/reconstruir/SVD_flower_orig.png}\\[1.5pt]
+      {\scriptsize\bfseries\color{AzulPrussia}Original}\\[-1.5pt]
+      {\tiny\color{Ardosia}$68\,480$ par. ($100\%$)}
+    \end{column}
+    \begin{column}{0.192\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{../assets/reconstruir/SVD_flower_k5.png}\\[1.5pt]
+      {\scriptsize\bfseries $k = 5$}\\[-1.5pt]
+      {\tiny\color{Ardosia}$3{,}9\%$ par. $\cdot$ erro $21{,}8\%$}
+    \end{column}
+    \begin{column}{0.192\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{../assets/reconstruir/SVD_flower_k20.png}\\[1.5pt]
+      {\scriptsize\bfseries\color{Ocre}$k = 20$ (destaque)}\\[-1.5pt]
+      {\tiny\color{Ocre}$15{,}6\%$ par. $\cdot$ erro $12{,}4\%$}
+    \end{column}
+    \begin{column}{0.192\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{../assets/reconstruir/SVD_flower_k50.png}\\[1.5pt]
+      {\scriptsize\bfseries $k = 50$}\\[-1.5pt]
+      {\tiny\color{Ardosia}$39{,}1\%$ par. $\cdot$ erro $6{,}1\%$}
+    \end{column}
+    \begin{column}{0.192\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{../assets/reconstruir/SVD_flower_k100.png}\\[1.5pt]
+      {\scriptsize\bfseries $k = 100$}\\[-1.5pt]
+      {\tiny\color{Ardosia}$78{,}1\%$ par. $\cdot$ erro $1{,}8\%$}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.06cm}
+  {\scriptsize\color{Ardosia}\textbf{Interpretação:} Com $k=20$ ($15{,}6\%$ dos parâmetros), a forma da flor já é nítida ($98{,}5\%$ da energia); o mesmo princípio gera o \textbf{LSI}.}
+\end{frame}
+
+\end{document}

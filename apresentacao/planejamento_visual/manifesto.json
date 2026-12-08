@@ -1,7 +1,7 @@
 {
   "projeto": "trabalho-algebra (IFCE — Recuperação da Informação e Álgebra Linear)",
-  "etapa": "pre_producao_visual",
-  "versao": "1.0.0",
+  "etapa": "consolidacao_cientifica_e_piloto_visual",
+  "versao": "2.0.0",
   "data_atualizacao": "2026-12-08",
   "direcao_artistica": {
     "conceito": "Atlas Científico Editorial — Defesa Europeia Contemporânea",
@@ -47,11 +47,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Crítica",
-      "status": "a_gerar",
+      "status": "aprovada_com_tratamento",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-01.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-01_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-01.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-01_capa_tratada.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-01.webp"
     },
     {
       "id": "PES-01",
@@ -73,11 +74,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Alta",
-      "status": "a_gerar",
+      "status": "aprovada",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-02.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-02_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-02.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-02.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-02.webp"
     },
     {
       "id": "FLOW-01",
@@ -87,10 +89,12 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Google Flow",
       "prioridade": "Média",
-      "status": "a_animar",
+      "status": "aprovado",
       "prompt_flow": "apresentacao/prompts/google_flow/FLOW-01.md",
-      "arquivo_destino": "apresentacao/assets/gerar/FLOW-01.mp4",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/videos/otimizados/FLOW-01_apresentacao.mp4",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/videos/FLOW-01.mp4",
+      "quadro_contingencia": "apresentacao/assets/videos/quadros/FLOW-01_f4.png"
     },
     {
       "id": "PES-02",
@@ -126,11 +130,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Média",
-      "status": "a_gerar",
+      "status": "aprovada",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-03.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-03_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-03.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-03.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-03.webp"
     },
     {
       "id": "FLOW-03",
@@ -140,10 +145,12 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Google Flow",
       "prioridade": "Baixa",
-      "status": "a_animar",
+      "status": "aprovado",
       "prompt_flow": "apresentacao/prompts/google_flow/FLOW-03.md",
-      "arquivo_destino": "apresentacao/assets/gerar/FLOW-03.mp4",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/videos/otimizados/FLOW-03_apresentacao.mp4",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/videos/FLOW-03.mp4",
+      "quadro_contingencia": "apresentacao/assets/videos/quadros/FLOW-03_f4.png"
     },
     {
       "id": "GEN-04",
@@ -153,11 +160,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Crítica",
-      "status": "a_gerar",
+      "status": "aprovada",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-04.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-04_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-04.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-04.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-04.webp"
     },
     {
       "id": "REU-CAP-02",
@@ -180,10 +188,12 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Google Flow",
       "prioridade": "Alta",
-      "status": "a_animar",
+      "status": "aprovado_com_ressalva_4_maos_inicio",
       "prompt_flow": "apresentacao/prompts/google_flow/FLOW-02.md",
-      "arquivo_destino": "apresentacao/assets/gerar/FLOW-02.mp4",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/videos/otimizados/FLOW-02_apresentacao.mp4",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/videos/FLOW-02.mp4",
+      "quadro_contingencia": "apresentacao/assets/videos/quadros/FLOW-02_f4.png"
     },
     {
       "id": "LAT-01",
@@ -204,11 +214,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Baixa",
-      "status": "a_gerar_opcional",
+      "status": "aprovada",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-05.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-05_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-05.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-05.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-05.webp"
     },
     {
       "id": "GEN-06",
@@ -218,11 +229,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Alta",
-      "status": "a_gerar",
+      "status": "aprovada_somente_conceitual",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-06.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-06_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-06.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-06.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-06.jpeg"
     },
     {
       "id": "LAT-02",
@@ -243,8 +255,9 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Manim",
       "prioridade": "Média",
-      "status": "a_animar",
-      "existe_no_disco": false
+      "status": "reservado_instancia_manim",
+      "existe_no_disco": false,
+      "diretorio_externo": "animacoes/ (gerenciado exclusivamente por outra instância AGY)"
     },
     {
       "id": "REC-02",
@@ -254,11 +267,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Alta",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p4/01_matriz_termo_documento.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-02_matriz_termo_documento.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-02_matriz_termo_documento.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "LAT-03",
@@ -290,8 +308,9 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Manim",
       "prioridade": "Alta",
-      "status": "a_animar",
-      "existe_no_disco": false
+      "status": "reservado_instancia_manim",
+      "existe_no_disco": false,
+      "diretorio_externo": "animacoes/ (gerenciado exclusivamente por outra instância AGY)"
     },
     {
       "id": "LAT-05",
@@ -312,8 +331,9 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Manim",
       "prioridade": "Alta",
-      "status": "a_animar",
-      "existe_no_disco": false
+      "status": "reservado_instancia_manim",
+      "existe_no_disco": false,
+      "diretorio_externo": "animacoes/ (gerenciado exclusivamente por outra instância AGY)"
     },
     {
       "id": "REC-03",
@@ -348,11 +368,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Crítica",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p3/05_vetores_antes_depois_diagonal.png",
       "avaliacao_origem": "Médio",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-04_tfidf_vetores_diagonal.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-04_tfidf_vetores_diagonal.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REU-P3-07",
@@ -386,8 +411,9 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Manim",
       "prioridade": "Alta",
-      "status": "a_animar",
-      "existe_no_disco": false
+      "status": "reservado_instancia_manim",
+      "existe_no_disco": false,
+      "diretorio_externo": "animacoes/ (gerenciado exclusivamente por outra instância AGY)"
     },
     {
       "id": "REC-05",
@@ -397,11 +423,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Alta",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p4/02_multiplicacao_AT_A.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-05_gram_multiplicacao.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-05_gram_multiplicacao.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REU-P4-09",
@@ -424,11 +455,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / TikZ",
       "prioridade": "Crítica",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p5/02_grafo_paginas_pagerank.png",
       "avaliacao_origem": "Ruim",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-06_pagerank_unificado.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-06_pagerank_unificado.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "LAT-07",
@@ -449,8 +485,9 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Manim",
       "prioridade": "Alta",
-      "status": "a_animar",
-      "existe_no_disco": false
+      "status": "reservado_instancia_manim",
+      "existe_no_disco": false,
+      "diretorio_externo": "animacoes/ (gerenciado exclusivamente por outra instância AGY)"
     },
     {
       "id": "REC-07",
@@ -460,11 +497,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib ou TikZ",
       "prioridade": "Crítica",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p6/01_decomposicao_svd_visual.png",
       "avaliacao_origem": "Médio",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-07_svd_proporcional.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-07_svd_proporcional.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REC-08",
@@ -474,11 +516,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Alta",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p6/02_valores_singulares_energia_erro.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-08_svd_espectro_energia.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-08_svd_espectro_energia.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "LAT-08",
@@ -499,8 +546,9 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Manim",
       "prioridade": "Crítica",
-      "status": "a_animar",
-      "existe_no_disco": false
+      "status": "reservado_instancia_manim",
+      "existe_no_disco": false,
+      "diretorio_externo": "animacoes/ (gerenciado exclusivamente por outra instância AGY)"
     },
     {
       "id": "REU-P6-06",
@@ -523,11 +571,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Média",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p6/05_comparacao_rankings_bow_tfidf_lsi.png",
       "avaliacao_origem": "Médio",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-09_lsi_sinonimia.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-09_lsi_sinonimia.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "GEN-07",
@@ -537,11 +590,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Baixa",
-      "status": "a_gerar_opcional",
+      "status": "aprovada_somente_conceitual",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-07.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-07_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-07.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-07.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-07.webp"
     },
     {
       "id": "REC-11",
@@ -551,11 +605,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Alta",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p7/02_matriz_similaridade_embeddings.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-11_blocos_embeddings.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-11_blocos_embeddings.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REC-10",
@@ -565,12 +624,17 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Alta",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p7/01_geometria_embeddings_pca_2d.png",
       "substitui": "figuras/p6/04_documentos_espaco_latente_lsi.png",
       "avaliacao_origem": "Médio",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-10_pca_embeddings.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-10_pca_embeddings.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REU-P7-03",
@@ -593,11 +657,12 @@
       "categoria": "D — GERAR",
       "ferramenta": "ChatGPT ImageGen / Google Gemini",
       "prioridade": "Média",
-      "status": "a_gerar",
+      "status": "aprovada_somente_conceitual",
       "prompt_imagegen": "apresentacao/prompts/imagegen/GEN-08.md",
       "prompt_gemini": "apresentacao/prompts/gemini/GEN-08_gemini.md",
-      "arquivo_destino": "apresentacao/assets/gerar/GEN-08.png",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/aprovados/imagens/GEN-08.png",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/gerar/GEN-08.webp"
     },
     {
       "id": "FLOW-04",
@@ -607,10 +672,12 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Google Flow",
       "prioridade": "Média",
-      "status": "a_animar",
+      "status": "aprovado_720p",
       "prompt_flow": "apresentacao/prompts/google_flow/FLOW-04.md",
-      "arquivo_destino": "apresentacao/assets/gerar/FLOW-04.mp4",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/videos/otimizados/FLOW-04_apresentacao.mp4",
+      "existe_no_disco": true,
+      "arquivo_original": "apresentacao/assets/videos/FLOW-04.mp4",
+      "quadro_contingencia": "apresentacao/assets/videos/quadros/FLOW-04_f5.png"
     },
     {
       "id": "LAT-09",
@@ -632,8 +699,9 @@
       "categoria": "E — ANIMAR",
       "ferramenta": "Manim",
       "prioridade": "Alta",
-      "status": "a_animar",
-      "existe_no_disco": false
+      "status": "reservado_instancia_manim",
+      "existe_no_disco": false,
+      "diretorio_externo": "animacoes/ (gerenciado exclusivamente por outra instância AGY)"
     },
     {
       "id": "REC-12",
@@ -643,11 +711,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Crítica",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p8/03_similaridades_e_limiar_rag.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-12_rag_limiar_1x2.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-12_rag_limiar_1x2.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REC-13",
@@ -695,11 +768,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Alta",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p9/02_desempenho_por_categoria.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-14_p9_categorias.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-14_p9_categorias.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REC-15",
@@ -709,11 +787,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Média",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p9/04_tempos_e_custo_computacional.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-15_p9_tempos.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-15_p9_tempos.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "REC-16",
@@ -723,11 +806,16 @@
       "categoria": "B — RECONSTRUIR",
       "ferramenta": "Python / Matplotlib",
       "prioridade": "Baixa",
-      "status": "a_reconstruir",
+      "status": "reconstruido_validado",
       "arquivo_origem": "figuras/p9/03_curva_erro_vs_qualidade_lsi.png",
       "avaliacao_origem": "Bom",
-      "arquivo_destino": "apresentacao/assets/reconstruir/REC-16_p9_curva_lsi.svg",
-      "existe_no_disco": false
+      "arquivo_destino": "apresentacao/assets/reconstruir/REC-16_p9_curva_lsi.pdf",
+      "existe_no_disco": true,
+      "formatos_exportados": [
+        "png_300dpi",
+        "svg",
+        "pdf"
+      ]
     },
     {
       "id": "LAT-10",
@@ -772,5 +860,43 @@
       "nota": "Ruim",
       "motivo": "Interface preta de baixíssimo contraste em projetor claro, não representa o RAG do projeto e sem licença aberta."
     }
-  ]
+  ],
+  "entregaveis_consolidacao": {
+    "notebooks_principais": [
+      "notebooks/01_iudison_fundamentos.ipynb",
+      "notebooks/02_pedro_aplicacoes.ipynb"
+    ],
+    "notebooks_arquivados": "notebooks/arquivo_fases_p0_p9/",
+    "folha_contato_videos": "apresentacao/assets/videos/folha_contato_videos.png",
+    "auditoria_audiovisual": "apresentacao/validacao/auditoria_audiovisual.md",
+    "auditoria_cientifica_final": "docs/validacao/CONSOLIDACAO_CIENTIFICA_FINAL.md",
+    "piloto_beamer": {
+      "fonte_tex": "apresentacao/piloto_beamer/piloto_5_slides.tex",
+      "pdf_compilado": "apresentacao/piloto_beamer/piloto_5_slides.pdf",
+      "slides_incluidos": [
+        1,
+        4,
+        5,
+        11,
+        15
+      ],
+      "imagens_renderizadas": [
+        "apresentacao/piloto_beamer/renderizados/slide_01_capa.png",
+        "apresentacao/piloto_beamer/renderizados/slide_04_rag.png",
+        "apresentacao/piloto_beamer/renderizados/slide_05_matematica.png",
+        "apresentacao/piloto_beamer/renderizados/slide_11_tfidf.png",
+        "apresentacao/piloto_beamer/renderizados/slide_15_svd.png"
+      ],
+      "estrategia_multimidia_e_mapeamento": "apresentacao/piloto_beamer/ESTRATEGIA_MULTIMIDIA_E_MAPEAMENTO.md",
+      "aguardando_aprovacao_humana_para_20_slides": true
+    },
+    "rec_adicionais": [
+      "apresentacao/assets/reconstruir/REC-04b_tfidf_rankings_comparacao.pdf",
+      "apresentacao/assets/reconstruir/SVD_flower_orig.png",
+      "apresentacao/assets/reconstruir/SVD_flower_k5.png",
+      "apresentacao/assets/reconstruir/SVD_flower_k20.png",
+      "apresentacao/assets/reconstruir/SVD_flower_k50.png",
+      "apresentacao/assets/reconstruir/SVD_flower_k100.png"
+    ]
+  }
 }
