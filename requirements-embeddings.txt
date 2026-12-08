@@ -1,3 +1,0 @@
-# Dependências opcionais para embeddings neurais (P7-P9) via ONNX Runtime em CPU
--r requirements.txt
-fastembed>=0.5,<1

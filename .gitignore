@@ -1,9 +1,8 @@
-__pycache__/
-*.py[cod]
-.venv/
-.ipynb_checkpoints/
-.pytest_cache/
-.env
-.env.*
-media/
-.cache_embeddings/
+# Lista de permissões (whitelist) — entrega final na branch main
+*
+!.gitignore
+!Recuperacao_da_Informacao.html
+!notebooks/
+notebooks/*
+!notebooks/01_iudison_fundamentos.ipynb
+!notebooks/02_pedro_aplicacoes.ipynb
