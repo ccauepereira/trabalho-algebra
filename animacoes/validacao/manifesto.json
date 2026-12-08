@@ -1,0 +1,363 @@
+[
+  {
+    "id": "MAN-01",
+    "titulo": "Como transformar um texto em vetor?",
+    "slide": 6,
+    "notebook": "../notebooks/01_busca_vetorial.ipynb",
+    "conceito": "Bag of Words e vetores coluna",
+    "objetivo": "Ligar a contagem à posição no vocabulário.",
+    "video": {
+      "arquivo": "export/videos/man01.mp4",
+      "duracao_s": 11.033333,
+      "resolucao": [
+        1920,
+        1080
+      ],
+      "codec": "h264",
+      "fps": 30,
+      "quadros": 331,
+      "bytes": 1106755,
+      "sha256": "a6ff98b9e11b143a8758f2b76d60942bffefe7a6ef2bc99f28bbed0dc12954ae"
+    },
+    "png_final": "export/quadros/man01/final.png",
+    "quadros_intermediarios": [
+      "export/quadros/man01/01.png",
+      "export/quadros/man01/02.png",
+      "export/quadros/man01/03.png"
+    ],
+    "folha_contato": "export/folhas_contato/man01.png",
+    "formulas": [
+      "d_1=(2,0,3)^T"
+    ],
+    "dados": [
+      "Exemplo aprovado e src/vetores.py"
+    ],
+    "limitacoes": "Exemplo didático de cinco tokens.",
+    "narracao_sugerida": "As duas ocorrências de computação vêm primeiro porque essa é a ordem do vocabulário.",
+    "clipes": [],
+    "validacao": {
+      "matematica": "PASS",
+      "inspecao_visual": "PASS",
+      "status": "PASS"
+    }
+  },
+  {
+    "id": "MAN-02",
+    "titulo": "O que muda quando o documento dobra?",
+    "slide": 8,
+    "notebook": "../notebooks/01_busca_vetorial.ipynb",
+    "conceito": "Produto escalar e magnitude",
+    "objetivo": "Mostrar um escore que dobra com as frequências.",
+    "video": {
+      "arquivo": "export/videos/man02.mp4",
+      "duracao_s": 11.7,
+      "resolucao": [
+        1920,
+        1080
+      ],
+      "codec": "h264",
+      "fps": 30,
+      "quadros": 351,
+      "bytes": 689250,
+      "sha256": "59b23ed87d888b970ae422e02522aaa24f1aa6ad403374fa5b0b41fd584840bc"
+    },
+    "png_final": "export/quadros/man02/final.png",
+    "quadros_intermediarios": [
+      "export/quadros/man02/01.png",
+      "export/quadros/man02/02.png",
+      "export/quadros/man02/03.png",
+      "export/quadros/man02/04.png"
+    ],
+    "folha_contato": "export/folhas_contato/man02.png",
+    "formulas": [
+      "q^Td_1=5",
+      "q^T(2d_1)=10"
+    ],
+    "dados": [
+      "Vetores do storyboard e src/vetores.py"
+    ],
+    "limitacoes": "O desenho mostra o plano computação–matemática porque futebol vale zero.",
+    "narracao_sugerida": "A seta cresce no mesmo raio e o produto cresce na mesma proporção.",
+    "clipes": [],
+    "validacao": {
+      "matematica": "PASS",
+      "inspecao_visual": "PASS",
+      "status": "PASS"
+    }
+  },
+  {
+    "id": "MAN-03",
+    "titulo": "O cosseno compara direções",
+    "slide": 9,
+    "notebook": "../notebooks/01_busca_vetorial.ipynb",
+    "conceito": "Norma, normalização e cosseno",
+    "objetivo": "Mostrar por que a escala positiva não muda o alinhamento.",
+    "video": {
+      "arquivo": "export/videos/man03.mp4",
+      "duracao_s": 13.066667,
+      "resolucao": [
+        1920,
+        1080
+      ],
+      "codec": "h264",
+      "fps": 30,
+      "quadros": 392,
+      "bytes": 626973,
+      "sha256": "9d89af16a4b13f832a6d48eb5d13a1cf05b341d1c1021002749b23745e93e9ca"
+    },
+    "png_final": "export/quadros/man03/final.png",
+    "quadros_intermediarios": [
+      "export/quadros/man03/01.png",
+      "export/quadros/man03/02.png",
+      "export/quadros/man03/03.png",
+      "export/quadros/man03/04.png"
+    ],
+    "folha_contato": "export/folhas_contato/man03.png",
+    "formulas": [
+      "\\hat u=u/\\|u\\|_2",
+      "\\operatorname{sim}(u,v)=u^Tv/(\\|u\\|_2\\|v\\|_2)",
+      "\\operatorname{sim}(q,d_1)=5/\\sqrt{26}"
+    ],
+    "dados": [
+      "Vetores do storyboard e src/vetores.py"
+    ],
+    "limitacoes": "Cosseno de vetor nulo é matematicamente indefinido. O ângulo de 180° requer vetores reais genéricos.",
+    "narracao_sugerida": "Os dois documentos chegam ao mesmo ponto do círculo unitário.",
+    "clipes": [],
+    "validacao": {
+      "matematica": "PASS",
+      "inspecao_visual": "PASS",
+      "status": "PASS"
+    }
+  },
+  {
+    "id": "MAN-04",
+    "titulo": "Ponderar termos muda a geometria",
+    "slide": 11,
+    "notebook": "../notebooks/02_tfidf_transformacoes_lineares.ipynb",
+    "conceito": "Transformação diagonal TF-IDF",
+    "objetivo": "Ver a alteração dos ângulos e da ordem dos documentos.",
+    "video": {
+      "arquivo": "export/videos/man04.mp4",
+      "duracao_s": 16.766667,
+      "resolucao": [
+        1920,
+        1080
+      ],
+      "codec": "h264",
+      "fps": 30,
+      "quadros": 503,
+      "bytes": 1176698,
+      "sha256": "0af69b85f8a88573c160337eb7af5956379026a3f0cb10b003c7b9e5c96f9338"
+    },
+    "png_final": "export/quadros/man04/final.png",
+    "quadros_intermediarios": [
+      "export/quadros/man04/01.png",
+      "export/quadros/man04/02.png",
+      "export/quadros/man04/03.png",
+      "export/quadros/man04/04.png",
+      "export/quadros/man04/05.png"
+    ],
+    "folha_contato": "export/folhas_contato/man04.png",
+    "formulas": [
+      "D=\\operatorname{diag}(w_1,\\ldots,w_m)",
+      "T(x)=Dx",
+      "B=DA"
+    ],
+    "dados": [
+      "Experimento P3 de quatro documentos, consulta dados rede",
+      "src/tfidf.py"
+    ],
+    "limitacoes": "A diagonal 1 e 2,5 é ilustrativa. Mudar o ranking não estabelece relevância semântica.",
+    "narracao_sugerida": "A ponderação reescala linhas da matriz. Na P3, D2 ultrapassa D1.",
+    "clipes": [],
+    "validacao": {
+      "matematica": "PASS",
+      "inspecao_visual": "PASS",
+      "status": "PASS"
+    }
+  },
+  {
+    "id": "MAN-05",
+    "titulo": "Como os links distribuem importância?",
+    "slide": 13,
+    "notebook": "../notebooks/04_autovetores_pagerank.ipynb",
+    "conceito": "Iteração de potência e autovalor unitário",
+    "objetivo": "Ligar transição de links à distribuição estacionária.",
+    "video": {
+      "arquivo": "export/videos/man05.mp4",
+      "duracao_s": 16.866667,
+      "resolucao": [
+        1920,
+        1080
+      ],
+      "codec": "h264",
+      "fps": 30,
+      "quadros": 506,
+      "bytes": 1306627,
+      "sha256": "520252a35300b23774c94661635fb92f530aaf192649c58eb7c49ebe32f7bc33"
+    },
+    "png_final": "export/quadros/man05/final.png",
+    "quadros_intermediarios": [
+      "export/quadros/man05/01.png",
+      "export/quadros/man05/02.png",
+      "export/quadros/man05/03.png",
+      "export/quadros/man05/04.png",
+      "export/quadros/man05/05.png"
+    ],
+    "folha_contato": "export/folhas_contato/man05.png",
+    "formulas": [
+      "M=0{,}85P+0{,}15\\mathbf{1}\\mathbf{1}^T/6",
+      "r^{(k+1)}=Mr^{(k)}",
+      "Mr=1\\cdot r"
+    ],
+    "dados": [
+      "Grafo e configuração do notebook P5",
+      "src/pagerank.py"
+    ],
+    "limitacoes": "Exemplo clássico simplificado. A animação amostra o histórico numérico.",
+    "narracao_sugerida": "Cada coluna distribui a massa de uma página de origem. O estado se estabiliza.",
+    "clipes": [],
+    "validacao": {
+      "matematica": "PASS",
+      "inspecao_visual": "PASS",
+      "status": "PASS"
+    }
+  },
+  {
+    "id": "MAN-06",
+    "titulo": "Uma matriz, três operações",
+    "slide": 14,
+    "notebook": "../notebooks/05_svd_lsi.ipynb",
+    "conceito": "SVD, posto reduzido e projeção",
+    "objetivo": "Relacionar os fatores à geometria e à perda de direção.",
+    "video": {
+      "arquivo": "export/videos/man06.mp4",
+      "duracao_s": 20.766667,
+      "resolucao": [
+        1920,
+        1080
+      ],
+      "codec": "h264",
+      "fps": 30,
+      "quadros": 623,
+      "bytes": 1454445,
+      "sha256": "7ae0ead6f4675d89bf624c7a70dde78008ac1a1cea7b7a9d2067148d0e7ceb26"
+    },
+    "png_final": "export/quadros/man06/final.png",
+    "quadros_intermediarios": [
+      "export/quadros/man06/01.png",
+      "export/quadros/man06/02.png",
+      "export/quadros/man06/03.png",
+      "export/quadros/man06/04.png",
+      "export/quadros/man06/05.png"
+    ],
+    "folha_contato": "export/folhas_contato/man06.png",
+    "formulas": [
+      "A=U\\Sigma V^T",
+      "A_k=U_k\\Sigma_kV_k^T",
+      "P_k=U_kU_k^T"
+    ],
+    "dados": [
+      "Matriz didática [[3,1],[0,2]] calculada com NumPy",
+      "Exemplo separado em R³ com src/svd.py"
+    ],
+    "limitacoes": "A projeção usa uma vista oblíqua, e a base 3D demonstrativa é diferente da fatoração 2D.",
+    "narracao_sugerida": "O primeiro componente produz um segmento. Na projeção, cada linha tracejada marca um resíduo.",
+    "clipes": [
+      {
+        "arquivo": "export/videos/man06a.mp4",
+        "duracao_s": 7.866667,
+        "resolucao": [
+          1920,
+          1080
+        ],
+        "codec": "h264",
+        "fps": 30,
+        "quadros": 236,
+        "bytes": 554947,
+        "sha256": "339d1b6671a56df6f3ab015f845d1e874bfb8324793d1f4f04767e21668a0ece"
+      },
+      {
+        "arquivo": "export/videos/man06b.mp4",
+        "duracao_s": 5.766667,
+        "resolucao": [
+          1920,
+          1080
+        ],
+        "codec": "h264",
+        "fps": 30,
+        "quadros": 173,
+        "bytes": 290511,
+        "sha256": "20cc602dd4626a9635457d8b388312776ae565a73b1b53862474e610dd6af8cc"
+      },
+      {
+        "arquivo": "export/videos/man06c.mp4",
+        "duracao_s": 7.133333,
+        "resolucao": [
+          1920,
+          1080
+        ],
+        "codec": "h264",
+        "fps": 30,
+        "quadros": 214,
+        "bytes": 341023,
+        "sha256": "e99e6cc8ec71f81a6edcf5d9ebd5bd3a7a0f87e47835626a970df66e17e6aa94"
+      }
+    ],
+    "validacao": {
+      "matematica": "PASS",
+      "inspecao_visual": "PASS",
+      "status": "PASS"
+    }
+  },
+  {
+    "id": "MAN-07",
+    "titulo": "Como a pergunta encontra seus trechos?",
+    "slide": 17,
+    "notebook": "../notebooks/07_rag.ipynb",
+    "conceito": "Embeddings e recuperação em lote",
+    "objetivo": "Distinguir busca, avaliação de evidência e geração.",
+    "video": {
+      "arquivo": "export/videos/man07.mp4",
+      "duracao_s": 16.033333,
+      "resolucao": [
+        1920,
+        1080
+      ],
+      "codec": "h264",
+      "fps": 30,
+      "quadros": 481,
+      "bytes": 1502167,
+      "sha256": "76b3210016437c0d5362b2b7589e77a2c689bc06c3af7696ef75c4a03326e0de"
+    },
+    "png_final": "export/quadros/man07/final.png",
+    "quadros_intermediarios": [
+      "export/quadros/man07/01.png",
+      "export/quadros/man07/02.png",
+      "export/quadros/man07/03.png",
+      "export/quadros/man07/04.png",
+      "export/quadros/man07/05.png"
+    ],
+    "folha_contato": "export/folhas_contato/man07.png",
+    "formulas": [
+      "q=E(p)",
+      "d_i=E(c_i)",
+      "D=[d_1\\ \\cdots\\ d_{48}]",
+      "s=\\widehat D^T\\widehat q"
+    ],
+    "dados": [
+      "validacao/recorte_p8.json",
+      "P8, consultas Q1/Q4 e 48 escores reais por consulta",
+      "src/rag/recuperacao.py"
+    ],
+    "limitacoes": "Geração ilustrativa. Não houve avaliação de resposta por LLM nesta cena.",
+    "narracao_sugerida": "Top-3 recupera itens. O melhor escore decide se a evidência passa pelo limiar de 0,45.",
+    "clipes": [],
+    "validacao": {
+      "matematica": "PASS",
+      "inspecao_visual": "PASS",
+      "status": "PASS"
+    }
+  }
+]
