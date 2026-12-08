@@ -1,0 +1,33 @@
+{
+  "dimensoes": [
+    214,
+    320
+  ],
+  "pixels": 68480,
+  "reconstrucoes": {
+    "5": {
+      "parametros": 2675,
+      "percentual_parametros": 3.9,
+      "erro_frobenius_pct": 21.84,
+      "energia_pct": 95.23
+    },
+    "20": {
+      "parametros": 10700,
+      "percentual_parametros": 15.6,
+      "erro_frobenius_pct": 12.42,
+      "energia_pct": 98.46
+    },
+    "50": {
+      "parametros": 26750,
+      "percentual_parametros": 39.1,
+      "erro_frobenius_pct": 6.12,
+      "energia_pct": 99.62
+    },
+    "100": {
+      "parametros": 53500,
+      "percentual_parametros": 78.1,
+      "erro_frobenius_pct": 1.84,
+      "energia_pct": 99.97
+    }
+  }
+}
